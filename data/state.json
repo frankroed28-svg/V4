@@ -1,0 +1,23 @@
+{
+ "cash": 1000.0,
+ "open": {},
+ "closed": [],
+ "signals": [],
+ "since": 1797769377.234414,
+ "cascades": 0,
+ "skips": {},
+ "liqs": {
+  "Gate": 1
+ },
+ "halted": null,
+ "updated": 1797769437.27788,
+ "running": true,
+ "feeds": {
+  "Binance": "forbundet",
+  "Bybit": "forbundet",
+  "OKX": "forbundet",
+  "Gate": "forbundet",
+  "Kraken": "forbundet"
+ },
+ "equity": 1000.0
+}
