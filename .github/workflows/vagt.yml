@@ -1,12 +1,11 @@
 name: V4 vagt
 
 # Reserve: starter botten, hvis den ikke kører, og genstarter den, hvis den ikke har skrevet i 30 minutter.
-# Planen (schedule) er slået fra, så længe repoet er privat: hvert kvarter ville bruge ca. 2.900
-# Actions-minutter om måneden, og et privat repo på gratis-planen har 2.000. Fjern # foran de to
-# linjer nedenfor, hvis repoet bliver offentligt.
+# Kører hvert kvarter. Det er gratis, fordi repoet er offentligt; i et privat repo ville det bruge
+# ca. 2.900 Actions-minutter om måneden.
 on:
-  # schedule:
-  #   - cron: "7,22,37,52 * * * *"
+  schedule:
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
