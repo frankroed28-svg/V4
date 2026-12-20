@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V4 live</title>
+<meta name="description" content="Live overblik over V4 kaskade-rebound, en papirhandels-bot for BTC og ETH.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6672,#9aa5b1);
+--line:light-dark(#e3e7eb,#262d35);--card:light-dark(#f5f7f9,#171d23);--slab:#ffd84a;--slabink:#101418;
+--good:light-dark(#17804a,#3ccf7e);--bad:light-dark(#c8332b,#ff6b5e);--warn:light-dark(#a86400,#ffb547)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1100px;margin:0 auto;padding:16px 16px 40px}
+h1{font-size:15px;font-weight:700;margin:0;color:var(--mute)}
+h2{font-size:20px;line-height:1.2;margin:34px 0 10px}
+p{margin:6px 0}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;background:var(--card)}
+.dot{width:10px;height:10px;border-radius:50%;background:currentColor}
+.ok{color:var(--good)}.no{color:var(--bad)}.wa{color:var(--warn)}
+.hero{background:var(--slab);color:var(--slabink);border-radius:18px;padding:20px;margin-top:14px}
+.hero .lbl{font-weight:700;font-size:14px;opacity:.75}
+.big{font-size:clamp(44px,11vw,72px);font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.chg{font-size:18px;font-weight:700}
+.say{font-size:17px;font-weight:600;margin-top:10px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:14px 16px}
+.card .k{font-size:13px;color:var(--mute);font-weight:600}
+.card .v{font-size:26px;font-weight:800;line-height:1.15}
+.card .s{font-size:13px;color:var(--mute)}
+.spark{width:100%;height:40px;display:block;margin-top:6px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin-top:12px}
+.nums div{border-top:2px solid var(--line);padding-top:8px}
+.nums b{display:block;font-size:24px}
+.nums span{font-size:13px;color:var(--mute)}
+.range{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--bad),var(--line) 35%,var(--line) 65%,var(--good));margin:26px 0 22px}
+.range i{position:absolute;top:-6px;width:4px;height:26px;border-radius:2px;background:var(--ink);transform:translateX(-50%)}
+.range em{position:absolute;top:-24px;transform:translateX(-50%);font-style:normal;font-size:12px;font-weight:700;white-space:nowrap}
+.range small{position:absolute;top:18px;font-size:12px;color:var(--mute);white-space:nowrap}
+.meter{margin:12px 0}
+.meter .bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:5px}
+.meter .bar i{display:block;height:100%;border-radius:5px}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.hbar{display:grid;grid-template-columns:7em minmax(0,1fr) 5em;gap:10px;align-items:center;font-size:14px;margin:8px 0}
+.hbar .t{position:relative;height:22px;background:var(--line);border-radius:4px}
+.hbar .t i{position:absolute;top:0;bottom:0;border-radius:4px}
+.hbar .t u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);text-decoration:none}
+.hbar .t .z{background:var(--mute);width:1px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--mute);font-weight:600;font-size:13px;padding:6px 8px 6px 0;border-bottom:1px solid var(--line)}
+td{padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600}
+.empty{color:var(--mute);font-size:15px;padding:10px 0}
+#eq{width:100%;height:220px;display:block}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;display:none;z-index:9}
+footer{margin-top:40px;font-size:13px;color:var(--mute)}
+button{font:inherit;font-weight:700;font-size:14px;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--slab)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media(prefers-reduced-motion:no-preference){.range i,.meter i{transition:left .6s,width .6s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>V4 Kaskade-rebound · kun papirpenge</h1>
+    <span class="pill" id="state"><span class="dot"></span><span>Henter…</span></span>
+  </div>
+
+  <section class="hero">
+    <div class="lbl">Saldo nu</div>
+    <div class="big" id="eqv">…</div>
+    <div class="chg" id="eqc"></div>
+    <p class="say" id="say">Henter data fra botten…</p>
+  </section>
+
+  <div class="nums" id="nums"></div>
+
+  <h2>Priser lige nu (Kraken)</h2>
+  <div class="grid" id="px"></div>
+
+  <h2 id="openh">Åbne handler</h2>
+  <div id="open"></div>
+
+  <h2>Saldo over tid</h2>
+  <svg id="eq" role="img" aria-label="Saldo efter hver lukket handel"></svg>
+  <div id="eqnote" class="empty"></div>
+
+  <h2>Sikkerhedsgrænser</h2>
+  <div class="card" id="risk"></div>
+
+  <h2>Virker idéen? (Fase 0)</h2>
+  <p class="s" style="color:var(--mute);font-size:14px">Gennemsnitlig prisændring efter alle signaler, også dem botten ikke handlede. Den lodrette streg til højre for midten er omkostningen (ca. 0,8 % for køb og salg). Idéen virker kun, hvis søjlerne når forbi den streg.</p>
+  <div id="f0"></div>
+
+  <h2>Seneste handler</h2>
+  <div id="trades"></div>
+
+  <h2>Seneste signaler</h2>
+  <div id="sigs"></div>
+
+  <h2>Hvorfor den lod være</h2>
+  <div id="skips"></div>
+
+  <h2>Datakilder</h2>
+  <div class="chips" id="feeds"></div>
+
+  <footer>
+    <p id="upd"></p>
+    <p>Data hentes fra <a href="https://github.com/frankroed28-svg/V4/blob/main/data/STATUS.md">V4 på GitHub</a> hvert minut. Botten skriver ca. hvert 5. minut. Priserne kommer direkte fra Krakens offentlige data. Ingen rigtige penge.</p>
+    <p><button id="reload">Opdatér nu</button></p>
+  </footer>
+</main>
+<div class="tip" id="tip"></div>
+
+<script>
+{
+const REPO = "frankroed28-svg/V4", START_USD = 1000, FEE = 0.004, COST_RT = 0.008;
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const usd = (v, d = 2) => "$" + Number(v).toLocaleString("en-US", {minimumFractionDigits: d, maximumFractionDigits: d});
+const sgn = (v, d = 2) => (v >= 0 ? "+" : "−") + usd(Math.abs(v), d);
+const pct = (v, d = 2) => (v >= 0 ? "+" : "−") + Math.abs(v * 100).toFixed(d).replace(".", ",") + " %";
+const num = (v, d = 0) => Number(v).toLocaleString("da-DK", {minimumFractionDigits: d, maximumFractionDigits: d});
+const dk = new Intl.DateTimeFormat("da-DK", {timeZone: "Europe/Copenhagen", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit"});
+const dkh = new Intl.DateTimeFormat("da-DK", {timeZone: "Europe/Copenhagen", hour: "numeric", hourCycle: "h23"});
+const when = t => dk.format(new Date(t * 1000));
+const ago = t => { const m = Math.round((Date.now() / 1000 - t) / 60); return m < 1 ? "lige nu" : m < 60 ? `${m} min. siden` : `${Math.floor(m / 60)} t ${m % 60} min. siden`; };
+const cls = v => v > 0 ? "ok" : v < 0 ? "no" : "";
+
+let S = null;                       // seneste state.json
+const live = {BTC: null, ETH: null}; // live bid/ask/last fra Kraken
+const hist = {BTC: [], ETH: []};     // priser siden siden blev åbnet
+
+// ---------- hent botten data ----------
+async function load() {
+  const urls = [`https://raw.githubusercontent.com/${REPO}/main/data/state.json?t=${Date.now()}`,
+                `https://api.github.com/repos/${REPO}/contents/data/state.json?ref=main`];
+  for (const u of urls) {
+    try {
+      const r = await fetch(u, {cache: "no-store", headers: u.includes("api.github") ? {Accept: "application/vnd.github.raw"} : {}});
+      if (!r.ok) continue;
+      S = await r.json();
+      render();
+      return;
+    } catch (e) {}
+  }
+  $("say").textContent = "Kunne ikke hente data fra GitHub. Prøver igen om et minut.";
+}
+
+function equityNow() {
+  if (!S) return 0;
+  let e = S.cash;
+  for (const [c, p] of Object.entries(S.open || {})) e += p.qty * (live[c]?.bid ?? p.entry);
+  return e;
+}
+
+function botState() {
+  const stale = Date.now() / 1000 - (S.updated || 0) > 15 * 60;
+  const h = +dkh.format(new Date());
+  if (S.halted) return ["no", "Stoppet: " + S.halted];
+  if (!S.running || stale) return ["no", stale ? "Står stille (" + ago(S.updated) + ")" : "Session slut"];
+  if (h >= 18) return ["wa", "Aftenpause til midnat"];
+  return ["ok", "Kører"];
+}
+
+function render() {
+  if (!S) return;
+  const closed = S.closed || [], open = Object.entries(S.open || {}), sigs = S.signals || [];
+  const eq = equityNow(), d = eq - START_USD;
+  const pnl = closed.reduce((a, x) => a + x.pnl, 0), wins = closed.filter(x => x.pnl > 0).length;
+  const fees = closed.concat(open.map(o => o[1])).reduce((a, x) => a + x.fee_in + (x.fee_out || 0), 0);
+
+  const [k, txt] = botState();
+  $("state").className = "pill " + k;
+  $("state").lastElementChild.textContent = txt;
+  $("eqv").textContent = usd(eq);
+  $("eqc").textContent = `${sgn(d)} (${pct(d / START_USD)}) siden start med ${usd(START_USD, 0)}`;
+
+  // én sætning der siger det vigtigste
+  let say;
+  if (S.halted) say = `Botten har stoppet sig selv (${S.halted}) og åbner ingen nye handler.`;
+  else if (open.length) say = `Botten har ${open.length === 1 ? "en åben handel" : open.length + " åbne handler"} i ${open.map(o => o[0]).join(" og ")} lige nu.`;
+  else if (!closed.length) {
+    const last = sigs[sigs.length - 1];
+    say = `Ingen handler endnu. Den har set ${S.cascades} kaskader og ${sigs.length} signal${sigs.length === 1 ? "" : "er"}` +
+          (last && last.traded !== true ? `; det seneste blev ikke handlet: ${last.traded}.` : ".") + " Den venter på et godt køb.";
+  } else say = `${closed.length} handler lukket, ${wins} vundet. Resultat ${sgn(pnl)} efter ${usd(fees)} i gebyr.`;
+  if (closed.length && closed.length < 30) say += " Under 30 handler er det for tidligt at dømme.";
+  $("say").textContent = say;
+
+  $("nums").innerHTML = [
+    [closed.length ? `${wins} af ${closed.length}` : "0", "handler vundet"],
+    [sgn(pnl), "resultat, lukkede"],
+    [usd(fees), "betalt i gebyr"],
+    [num(S.cascades), "kaskader set"],
+    [num(sigs.length), "signaler"],
+  ].map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+
+  renderOpen(open);
+  renderEquity(closed);
+  renderRisk(eq, closed);
+  renderF0(sigs);
+
+  $("trades").innerHTML = closed.length ? `<table class="stack"><thead><tr><th>Solgt</th><th>Mønt</th><th>Købt</th><th>Solgt til</th><th>Hvorfor</th><th>Resultat</th></tr></thead><tbody>` +
+    closed.slice(-20).reverse().map(x => `<tr><td>${when(x.t_out)}</td><td><b>${esc(x.coin)}</b></td><td>${num(x.entry, 2)}</td><td>${num(x.exit, 2)}</td><td>${esc(x.why)}</td><td class="${cls(x.pnl)}"><b>${sgn(x.pnl)}</b></td></tr>`).join("") +
+    `</tbody></table>` : `<div class="empty">Ingen lukkede handler endnu.</div>`;
+
+  $("sigs").innerHTML = sigs.length ? `<table class="stack"><thead><tr><th>Tid</th><th>Mønt</th><th>Fald</th><th>Pris</th><th>Handlet?</th></tr></thead><tbody>` +
+    sigs.slice(-15).reverse().map(x => `<tr><td>${when(x.t)}</td><td><b>${esc(x.coin)}</b></td><td>${pct(-x.drop)}</td><td>${num(x.price)}</td><td class="${x.traded === true ? "ok" : ""}">${x.traded === true ? "<b>Ja, købt</b>" : "Nej: " + esc(x.traded || "venter")}</td></tr>`).join("") +
+    `</tbody></table>` : `<div class="empty">Ingen signaler endnu.</div>`;
+
+  const sk = Object.entries(S.skips || {}).sort((a, b) => b[1] - a[1]), mx = Math.max(1, ...sk.map(x => x[1]));
+  $("skips").innerHTML = sk.length ? sk.map(([w, n]) => `<div class="hbar" style="grid-template-columns:minmax(0,12em) minmax(0,1fr) 3em"><span>${esc(w)}</span><span class="t"><i style="left:0;width:${n / mx * 100}%;background:var(--mute)"></i></span><b>${n}</b></div>`).join("")
+    : `<div class="empty">Den har ikke sprunget noget over endnu.</div>`;
+
+  $("feeds").innerHTML = Object.entries(S.feeds || {}).sort().map(([n, st]) =>
+    `<span class="${st === "forbundet" ? "ok" : "no"}">● ${esc(n)}: ${esc(st)}${S.liqs?.[n] ? ` · ${num(S.liqs[n])} likvidationer` : ""}</span>`).join("");
+
+  $("upd").textContent = `Botten skrev sidst ${when(S.updated)} (${ago(S.updated)}). Kørt siden ${when(S.since)}.`;
+}
+
+function renderOpen(open) {
+  $("openh").textContent = open.length ? `Åbne handler (${open.length})` : "Åbne handler";
+  $("open").innerHTML = open.length ? `<div class="grid">` + open.map(([c, p]) => {
+    const bid = live[c]?.bid ?? p.entry;
+    const un = p.qty * bid * (1 - FEE) - (p.qty * p.entry + p.fee_in);
+    const lo = Math.min(p.stop, bid), hi = Math.max(p.target, bid), at = v => ((v - lo) / (hi - lo) * 100).toFixed(1) + "%";
+    return `<div class="card"><div class="row"><b style="font-size:20px">${esc(c)}</b><span>købt ${when(p.t)}</span></div>
+      <div class="v ${cls(un)}">${sgn(un)}</div><div class="s">hvis solgt nu, efter gebyr · ${usd(p.qty * p.entry)} investeret</div>
+      <div class="range"><i style="left:${at(bid)}"></i><em style="left:${at(bid)}">${num(bid)}</em>
+        <small style="left:0">stop ${num(p.stop)}</small><small style="right:0">mål ${num(p.target)}</small>
+        <small style="left:${at(p.entry)};transform:translateX(-50%);top:-22px;color:var(--mute)">${Math.abs((bid - p.entry) / p.entry) > .002 ? "købt " + num(p.entry) : ""}</small></div>
+      <div class="s">Sælges ved stop, mål, trailing stop eller senest ${when(p.t + 14400)}.</div></div>`;
+  }).join("") + `</div>` : `<div class="empty">Ingen åbne handler. Botten venter på næste kaskade.</div>`;
+}
+
+function renderEquity(closed) {
+  const svg = $("eq");
+  if (!closed.length) { svg.style.display = "none"; $("eqnote").textContent = "Kurven tegnes, når den første handel er lukket."; return; }
+  svg.style.display = ""; $("eqnote").textContent = "";
+  const pts = [{t: S.since, v: START_USD, x: null}];
+  let v = START_USD;
+  for (const c of closed) { v += c.pnl; pts.push({t: c.t_out, v, x: c}); }
+  pts.push({t: Date.now() / 1000, v: equityNow(), x: "nu"});
+  const W = svg.clientWidth || 600, H = 220, P = {l: 8, r: 64, t: 14, b: 24};
+  const t0 = pts[0].t, t1 = pts[pts.length - 1].t;
+  const vs = pts.map(p => p.v), lo = Math.min(...vs, START_USD), hi = Math.max(...vs, START_USD), pad = (hi - lo) * .15 || 10;
+  const X = t => P.l + (t - t0) / Math.max(1, t1 - t0) * (W - P.l - P.r), Y = v => P.t + (hi + pad - v) / (hi - lo + 2 * pad) * (H - P.t - P.b);
+  let d = `M${X(pts[0].t)},${Y(pts[0].v)}`;
+  for (let i = 1; i < pts.length; i++) d += `H${X(pts[i].t)}V${Y(pts[i].v)}`;
+  const last = pts[pts.length - 1], col = last.v >= START_USD ? "var(--good)" : "var(--bad)";
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = `<line x1="${P.l}" x2="${W - P.r}" y1="${Y(START_USD)}" y2="${Y(START_USD)}" stroke="var(--mute)" stroke-dasharray="3 4"/>
+    <text x="${W - P.r + 6}" y="${Y(START_USD) + 4}" font-size="12" fill="var(--mute)">start</text>
+    <path d="${d}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="${X(last.t)}" cy="${Y(last.v)}" r="5" fill="${col}"/>
+    <text x="${W - P.r + 6}" y="${Y(last.v) + (Math.abs(Y(last.v) - Y(START_USD)) < 14 ? -10 : 4)}" font-size="13" font-weight="700" fill="var(--ink)">${usd(last.v, 0)}</text>
+    <text x="${P.l}" y="${H - 6}" font-size="12" fill="var(--mute)">${when(t0)}</text>
+    <text x="${W - P.r}" y="${H - 6}" font-size="12" fill="var(--mute)" text-anchor="end">nu</text>
+    ${pts.slice(1, -1).map(p => `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="4" fill="${p.x.pnl >= 0 ? "var(--good)" : "var(--bad)"}" stroke="var(--bg)" stroke-width="2"/>`).join("")}`;
+  svg.onpointermove = e => {
+    const r = svg.getBoundingClientRect(), mx = (e.clientX - r.left) / r.width * W;
+    let best = pts[0]; for (const p of pts) if (Math.abs(X(p.t) - mx) < Math.abs(X(best.t) - mx)) best = p;
+    const x = best.x, tip = $("tip");
+    tip.textContent = x === null ? `Start: ${usd(START_USD)}` : x === "nu" ? `Nu: ${usd(best.v)}` :
+      `${when(x.t_out)} ${x.coin} ${x.why}: ${sgn(x.pnl)} → ${usd(best.v)}`;
+    tip.style.display = "block"; tip.style.left = Math.min(e.clientX + 12, innerWidth - 230) + "px"; tip.style.top = e.clientY - 36 + "px";
+  };
+  svg.onpointerleave = () => $("tip").style.display = "none";
+}
+
+function renderRisk(eq, closed) {
+  let peak = S.peak ?? START_USD, v = START_USD;
+  for (const c of closed) { v += c.pnl; peak = Math.max(peak, v); }
+  peak = Math.max(peak, eq);
+  const dd = Math.max(0, 1 - eq / peak);
+  const ds = S.day_start ?? eq, day = Math.max(0, 1 - eq / ds);
+  const m = (lbl, used, lim, note) => {
+    const f = Math.min(1, used / lim), c = f > .66 ? "var(--bad)" : f > .33 ? "var(--warn)" : "var(--good)";
+    return `<div class="meter"><div class="row"><b>${lbl}</b><span>${used > 0 ? "−" + (used * 100).toFixed(2).replace(".", ",") : "0,00"} % af højst −${(lim * 100).toFixed(0)} %</span></div>
+      <div class="bar"><i style="width:${Math.max(1.5, f * 100)}%;background:${c}"></i></div><div class="row" style="color:var(--mute);font-size:13px">${note}</div></div>`;
+  };
+  $("risk").innerHTML = m("Tab i dag", day, .03, "Ved −3 % på en dag åbner den ingen nye handler resten af dagen.") +
+    m("Fald fra toppen", dd, .10, `Toppen er ${usd(peak)}. Ved −10 % stopper botten helt.`) +
+    `<p style="font-size:14px;color:var(--mute);margin-top:12px">Højst 1 % af saldoen i risiko pr. handel og højst 50 % af saldoen i én handel. Ingen nye handler kl. 18–24.</p>`;
+}
+
+function renderF0(sigs) {
+  const H = [["r15m", "15 min"], ["r1t", "1 time"], ["r4t", "4 timer"]];
+  const rows = H.map(([k, l]) => { const v = sigs.filter(s => k in s).map(s => s[k]); return {l, n: v.length, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, up: v.filter(x => x > 0).length}; });
+  const span = Math.max(.02, ...rows.filter(r => r.avg !== null).map(r => Math.abs(r.avg) * 1.2)), Z = v => 50 + v / span * 50;
+  const out = rows.map(r => {
+    const bar = r.avg === null ? "" : `<i style="left:${Math.min(50, Z(r.avg))}%;width:${Math.abs(Z(r.avg) - 50)}%;background:${r.avg > COST_RT ? "var(--good)" : r.avg > 0 ? "var(--warn)" : "var(--bad)"}"></i>`;
+    return `<div class="hbar"><span><b>${r.l}</b><br><small style="color:var(--mute)">${r.n} signaler</small></span><span class="t">${bar}<u class="z" style="left:50%"></u><u style="left:${Z(COST_RT)}%" title="omkostning"></u></span><b class="${r.avg === null ? "" : r.avg > COST_RT ? "ok" : "no"}">${r.avg === null ? "–" : pct(r.avg)}</b></div>`;
+  }).join("");
+  const n = rows[1].n, avg = rows[1].avg;
+  const oc = {}; sigs.forEach(s => s.outcome && (oc[s.outcome] = (oc[s.outcome] || 0) + 1));
+  let verdict = n < 30 ? `For tidligt at sige. Der skal mindst 30 målte signaler til; der er ${n} efter 1 time.` :
+    avg > COST_RT ? "Ja, indtil videre: prisen stiger i snit mere end omkostningerne." : "Nej, indtil videre: prisen stiger ikke nok til at betale omkostningerne.";
+  const ocs = Object.entries(oc).map(([k, v]) => `${k} ${v}`).join(", ");
+  $("f0").innerHTML = `<div class="card">${out}<p style="font-weight:700;margin-top:12px">${esc(verdict)}</p>${ocs ? `<p style="font-size:14px;color:var(--mute)">Ville have ramt først: ${esc(ocs)}.</p>` : ""}</div>`;
+}
+
+// ---------- live priser fra Kraken ----------
+function renderPx() {
+  $("px").innerHTML = ["BTC", "ETH"].map(c => {
+    const p = live[c], h = hist[c];
+    if (!p) return `<div class="card"><div class="k">${c}/USD</div><div class="v">…</div><div class="s">forbinder…</div></div>`;
+    let path = "";
+    if (h.length > 1) {
+      const lo = Math.min(...h), hi = Math.max(...h), r = hi - lo || 1;
+      path = `<svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none"><polyline fill="none" stroke="var(--ink)" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${h.map((v, i) => `${i / (h.length - 1) * 100},${38 - (v - lo) / r * 36}`).join(" ")}"/></svg>`;
+    }
+    return `<div class="card"><div class="k">${c}/USD</div><div class="v">${usd(p.last, c === "BTC" ? 0 : 2)}</div>
+      <div class="s"><span class="${cls(p.chg)}">${pct(p.chg / 100)}</span> på 24 timer${h.length > 1 ? " · kurven viser tiden siden du åbnede siden" : ""}</div>${path}</div>`;
+  }).join("");
+}
+
+let ws, lastPx = 0;
+function connect() {
+  try { ws = new WebSocket("wss://ws.kraken.com/v2"); } catch (e) { return setTimeout(connect, 5000); }
+  ws.onopen = () => ws.send(JSON.stringify({method: "subscribe", params: {channel: "ticker", symbol: ["BTC/USD", "ETH/USD"]}}));
+  ws.onmessage = e => {
+    const m = JSON.parse(e.data);
+    if (m.channel !== "ticker" || !m.data) return;
+    for (const d of m.data) {
+      const c = d.symbol.split("/")[0];
+      live[c] = {bid: d.bid, ask: d.ask, last: d.last, chg: d.change_pct};
+    }
+    const now = Date.now();
+    if (now - lastPx > 1000) {
+      lastPx = now;
+      for (const c of ["BTC", "ETH"]) if (live[c]) { hist[c].push(live[c].last); if (hist[c].length > 600) hist[c].shift(); }
+      renderPx();
+      if (S) { $("eqv").textContent = usd(equityNow()); if (Object.keys(S.open || {}).length) render(); }
+    }
+  };
+  ws.onclose = () => setTimeout(connect, 5000);
+}
+
+renderPx();
+connect();
+load();
+setInterval(load, 60000);
+$("reload").addEventListener("click", load);
+const ro = new ResizeObserver(() => S && renderEquity(S.closed || []));
+ro.observe($("eq"));
+}
+</script>
+</body>
+</html>
