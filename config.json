@@ -1,0 +1,40 @@
+{
+  "start_usd": 1000,
+  "assets": {"BTC": "BTC/USD", "ETH": "ETH/USD"},
+
+  "hawkes_alpha": 0.06,
+  "hawkes_beta": 0.10,
+  "cascade_multiple": 5,
+  "cascade_min_rise": 0.10,
+  "cascade_max_sec": 1800,
+  "lookback_sec": 900,
+  "min_drop": 0.004,
+  "ready_sec": 600,
+  "ofi_min": 0.25,
+  "ofi_smooth_sec": 2,
+  "bounce_min": 0.001,
+
+  "fee_taker": 0.004,
+  "stop_buffer": 0.002,
+  "min_stop_pct": 0.006,
+  "max_stop_pct": 0.02,
+  "retrace": 0.6,
+  "min_target_cost_mult": 3.0,
+  "min_reward_risk": 1.0,
+  "trail_start": 0.012,
+  "trail_pct": 0.006,
+  "max_hold_sec": 14400,
+
+  "risk_per_trade": 0.01,
+  "max_position": 0.5,
+  "daily_loss": 0.03,
+  "max_drawdown": 0.10,
+  "calibration_trades": 50,
+  "calibration_gap": 0.08,
+
+  "pause_hours": [18, 24],
+  "latency_min_sec": 1.0,
+  "latency_max_sec": 3.0,
+  "book_depth": 10,
+  "horizons": {"r15m": 900, "r1t": 3600, "r4t": 14400}
+}

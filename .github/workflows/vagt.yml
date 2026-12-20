@@ -1,0 +1,51 @@
+name: V4 vagt
+
+# Reserve: starter botten, hvis den ikke kører, og genstarter den, hvis den ikke har skrevet i 30 minutter.
+# Planen (schedule) er slået fra, så længe repoet er privat: hvert kvarter ville bruge ca. 2.900
+# Actions-minutter om måneden, og et privat repo på gratis-planen har 2.000. Fjern # foran de to
+# linjer nedenfor, hvis repoet bliver offentligt.
+on:
+  # schedule:
+  #   - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: v4-vagt
+  cancel-in-progress: false
+
+jobs:
+  tjek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          run=$(gh run list -w v4.yml --limit 20 --json databaseId,status \
+                --jq '[.[]|select(.status!="completed")][0].databaseId // empty')
+          if [ -z "$run" ]; then
+            echo "V4 kører ikke. Starter den."
+            gh workflow run v4.yml --ref main
+            exit 0
+          fi
+          updated=$(gh api "repos/$GH_REPO/contents/data/state.json" -H "Accept: application/vnd.github.raw" \
+                    | jq -r '.updated // 0' || echo 0)
+          started=$(gh run view "$run" --json createdAt --jq '.createdAt|fromdateiso8601')
+          updated=${updated%.*}; updated=${updated:-0}; started=${started%.*}
+          now=$(date +%s)
+          newest=$(( updated > started ? updated : started ))
+          echo "Kørsel $run. Sidst skrevet for $(( (now - updated) / 60 )) min. siden."
+          if [ $(( now - newest )) -gt 1800 ]; then
+            echo "V4 er gået i stå. Genstarter."
+            gh run cancel "$run"
+            for i in $(seq 30); do
+              [ "$(gh run view "$run" --json status --jq .status)" = completed ] && break
+              sleep 5
+            done
+            gh workflow run v4.yml --ref main
+          fi

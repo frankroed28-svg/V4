@@ -1,0 +1,58 @@
+name: V4 kaskade-rebound
+
+# Papirpenge. Starter, når START ændres, eller med "Run workflow".
+# Fire job efter hinanden på ca. 5 timer 45 min (GitHub stopper et job efter 6 timer),
+# og derefter starter den selv næste runde. Rører kun dette repo.
+on:
+  push:
+    branches: [main]
+    paths: ["START"]
+  workflow_dispatch:
+    inputs:
+      sekunder:
+        description: "Sekunder pr. job (20700 = fuld kørsel)"
+        default: "20700"
+      kaede:
+        description: "Start næste runde bagefter"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: v4
+  cancel-in-progress: false
+
+jobs:
+  jagt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        del: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install -q websockets pytest
+      - run: python -m pytest -q
+      - env: {PYTHONUNBUFFERED: "1"}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python bot.py --seconds "${{ inputs.sekunder || '20700' }}" --commit
+
+  # Starter næste runde, når denne er slut. Stopper ikke, medmindre kørslen annulleres.
+  igen:
+    needs: jagt
+    if: ${{ !cancelled() && (github.event_name == 'push' || inputs.kaede) }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+        run: gh api -X POST "repos/$GH_REPO/actions/workflows/v4.yml/dispatches" -f ref=main
