@@ -141,12 +141,12 @@
  },
  "liqs": {
   "Gate": 239,
-  "Bybit": 187,
-  "OKX": 81,
+  "Bybit": 188,
+  "OKX": 82,
   "Binance": 119
  },
  "halted": null,
- "updated": 1797805034.8603103,
+ "updated": 1797805336.3957577,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
