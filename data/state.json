@@ -2,18 +2,35 @@
  "cash": 1000.0,
  "open": {},
  "closed": [],
- "signals": [],
+ "signals": [
+  {
+   "t": 1797798698.000402,
+   "coin": "ETH",
+   "price": 1548.6350000000002,
+   "high": 1555.0749999999998,
+   "low": 1546.9499999999998,
+   "drop": 0.005224828384483064,
+   "ofi": 0.605,
+   "stop": 1539.34816,
+   "target": 1553.515,
+   "cost_rt": 0.008006457299492774,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  }
+ ],
  "since": 1797769377.234414,
- "cascades": 0,
- "skips": {},
+ "cascades": 4,
+ "skips": {
+  "for lille mål efter gebyr": 1
+ },
  "liqs": {
-  "Gate": 10,
-  "Bybit": 6,
-  "OKX": 12,
-  "Binance": 1
+  "Gate": 23,
+  "Bybit": 15,
+  "OKX": 15,
+  "Binance": 20
  },
  "halted": null,
- "updated": 1797798400.5415475,
+ "updated": 1797798702.0313435,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
