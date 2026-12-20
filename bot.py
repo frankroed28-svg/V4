@@ -261,7 +261,7 @@ class Bot:
             self.feed("Bybit", "wss://stream.bybit.com/v5/public/linear",
                       {"op": "subscribe", "args": [f"allLiquidation.{c}USDT" for c in coins]},
                       self.on_bybit, '{"op":"ping"}'),
-            self.feed("Binance", "wss://fstream.binance.com/ws/!forceOrder@arr", None, self.on_binance),
+            self.feed("Binance", "wss://fstream.binance.com/market/ws/!forceOrder@arr", None, self.on_binance),
             self.feed("Gate", "wss://fx-ws.gateio.ws/v4/ws/usdt",
                       lambda: {"time": int(time.time()), "channel": "futures.public_liquidates",
                                "event": "subscribe", "payload": [f"{c}_USDT" for c in coins]},
