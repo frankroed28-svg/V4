@@ -7,12 +7,12 @@
  "cascades": 0,
  "skips": {},
  "liqs": {
-  "Gate": 9,
+  "Gate": 10,
   "Bybit": 5,
-  "OKX": 9
+  "OKX": 12
  },
  "halted": null,
- "updated": 1797769883.9815116,
+ "updated": 1797770186.734801,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
