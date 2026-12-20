@@ -7,10 +7,12 @@
  "cascades": 0,
  "skips": {},
  "liqs": {
-  "Gate": 1
+  "Gate": 9,
+  "Bybit": 5,
+  "OKX": 9
  },
  "halted": null,
- "updated": 1797769437.27788,
+ "updated": 1797769738.6117926,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
