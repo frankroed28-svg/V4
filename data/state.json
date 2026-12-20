@@ -8,13 +8,13 @@
  "skips": {},
  "liqs": {
   "Gate": 10,
-  "Bybit": 5,
+  "Bybit": 6,
   "OKX": 12,
   "Binance": 1
  },
  "halted": null,
- "updated": 1797771091.1971147,
- "running": true,
+ "updated": 1797771159.874776,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "OKX": "forbundet",
