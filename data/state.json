@@ -2201,13 +2201,13 @@
   "for lille mål efter gebyr": 122
  },
  "liqs": {
-  "Gate": 3210,
-  "Bybit": 2674,
-  "OKX": 1625,
-  "Binance": 2529
+  "Gate": 3221,
+  "Bybit": 2691,
+  "OKX": 1642,
+  "Binance": 2546
  },
  "halted": null,
- "updated": 1797890385.0259376,
+ "updated": 1797890686.4668624,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
