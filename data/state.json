@@ -1549,7 +1549,8 @@
    "cost_rt": 0.008053913078639069,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": -0.0015735879827746269
+   "r15m": -0.0015735879827746269,
+   "outcome": "stop"
   },
   {
    "t": 1797862406.0012903,
@@ -1564,7 +1565,8 @@
    "cost_rt": 0.008107821070932842,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": -0.0015196032184590091
+   "r15m": -0.0015196032184590091,
+   "outcome": "stop"
   },
   {
    "t": 1797862410.0009472,
@@ -1607,22 +1609,65 @@
    "target": 1489.826,
    "cost_rt": 0.008168505056836755,
    "traded": "for lille mål efter gebyr",
+   "done": false,
+   "outcome": "stop"
+  },
+  {
+   "t": 1797863463.0003912,
+   "coin": "BTC",
+   "price": 44939.100000000006,
+   "high": 45212.149999999994,
+   "low": 44887.65,
+   "drop": 0.007177274250394922,
+   "ofi": 0.275,
+   "stop": 44674.7336,
+   "target": 45139.1,
+   "cost_rt": 0.008235874772747976,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1797863467.0005302,
+   "coin": "ETH",
+   "price": 1478.6750000000002,
+   "high": 1490.23,
+   "low": 1474.145,
+   "drop": 0.010793635881709559,
+   "ofi": 0.471,
+   "stop": 1470.0564200000001,
+   "target": 1488.5810000000001,
+   "cost_rt": 0.008344903376333536,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1797863535.0010102,
+   "coin": "BTC",
+   "price": 44912.45,
+   "high": 45212.149999999994,
+   "low": 44853.25,
+   "drop": 0.007938131674781983,
+   "ofi": 0.371,
+   "stop": 44647.5974,
+   "target": 45132.439999999995,
+   "cost_rt": 0.008207069531944831,
+   "traded": "for lille mål efter gebyr",
    "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 236,
+ "cascades": 239,
  "skips": {
-  "for lille mål efter gebyr": 91
+  "for lille mål efter gebyr": 94
  },
  "liqs": {
-  "Gate": 2212,
-  "Bybit": 1774,
-  "OKX": 1111,
-  "Binance": 1791
+  "Gate": 2292,
+  "Bybit": 1820,
+  "OKX": 1130,
+  "Binance": 1808
  },
  "halted": null,
- "updated": 1797863314.661772,
+ "updated": 1797863616.2302604,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
