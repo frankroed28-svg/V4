@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 21/12 03:47. Kører. Startet 20/12 13:22.
+Opdateret 21/12 03:52. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 21/12 03:47. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 70 |
-| Signaler | 41 |
+| Kaskader set | 73 |
+| Signaler | 43 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -22,15 +22,17 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 36 | -0.05% | 42% |
 | 1 time | 30 | -0.15% | 40% |
-| 4 timer | 12 | -1.05% | 8% |
+| 4 timer | 14 | -0.98% | 7% |
 
-Ville have ramt: stop 24, mål 11.
+Ville have ramt: stop 25, mål 11.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 21/12 03:52 | BTC | 0.60% | 45,686 | for lille mål efter gebyr |
+| 21/12 03:49 | BTC | 0.55% | 45,759 | for lille mål efter gebyr |
 | 21/12 03:43 | BTC | 0.69% | 45,790 | for lille mål efter gebyr |
 | 21/12 03:43 | ETH | 0.80% | 1,505 | for lille mål efter gebyr |
 | 21/12 03:39 | BTC | 0.77% | 45,868 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 24, mål 11.
 | 21/12 03:07 | BTC | 0.49% | 45,916 | for lille mål efter gebyr |
 | 21/12 02:25 | ETH | 0.52% | 1,516 | for lille mål efter gebyr |
 | 21/12 02:07 | BTC | 0.62% | 45,833 | for lille mål efter gebyr |
-| 21/12 02:05 | ETH | 1.06% | 1,514 | for lille mål efter gebyr |
-| 21/12 02:05 | BTC | 0.72% | 45,817 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 593 |
-| Bybit | forbundet | 658 |
-| Gate | forbundet | 848 |
+| Binance | forbundet | 601 |
+| Bybit | forbundet | 695 |
+| Gate | forbundet | 863 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 431 |
+| OKX | forbundet | 436 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 41 |
+| for lille mål efter gebyr | 43 |
