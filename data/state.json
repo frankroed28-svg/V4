@@ -928,11 +928,11 @@
  "liqs": {
   "Gate": 1291,
   "Bybit": 936,
-  "OKX": 697,
-  "Binance": 964
+  "OKX": 698,
+  "Binance": 965
  },
  "halted": null,
- "updated": 1797840170.7630246,
+ "updated": 1797840472.0291708,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
