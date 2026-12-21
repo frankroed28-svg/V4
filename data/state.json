@@ -69,10 +69,11 @@
    "target": 1549.978,
    "cost_rt": 0.00800646832622356,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": 0.0006403642961330114,
    "outcome": "stop",
-   "r1t": -0.0052652175459816375
+   "r1t": -0.0052652175459816375,
+   "r4t": -0.016659174188791148
   },
   {
    "t": 1797800525.0010462,
@@ -86,10 +87,11 @@
    "target": 46703.42999999999,
    "cost_rt": 0.008002147090745686,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": 0.001371990986513305,
    "outcome": "stop",
-   "r1t": -0.0029372201401404174
+   "r1t": -0.0029372201401404174,
+   "r4t": -0.013208902267649814
   },
   {
    "t": 1797802741.0009022,
@@ -319,7 +321,8 @@
    "target": 1532.6080000000002,
    "cost_rt": 0.008006545809209294,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0032009007033474424
   },
   {
    "t": 1797813977.0008483,
@@ -333,7 +336,8 @@
    "target": 1531.5989999999997,
    "cost_rt": 0.00800654945328438,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.004021364316613596
   },
   {
    "t": 1797814152.000707,
@@ -376,21 +380,35 @@
    "cost_rt": 0.008006569590024729,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1797814942.0007925,
+   "coin": "ETH",
+   "price": 1521.565,
+   "high": 1528.8249999999998,
+   "low": 1520.005,
+   "drop": 0.0057691364283025915,
+   "ofi": 0.302,
+   "stop": 1512.44058,
+   "target": 1526.8619999999999,
+   "cost_rt": 0.008006572180616662,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 51,
+ "cascades": 53,
  "skips": {
-  "for lille mål efter gebyr": 23
+  "for lille mål efter gebyr": 24
  },
  "liqs": {
-  "Gate": 579,
+  "Gate": 583,
   "Bybit": 515,
-  "OKX": 292,
-  "Binance": 409
+  "OKX": 301,
+  "Binance": 419
  },
  "halted": null,
- "updated": 1797814685.5059383,
+ "updated": 1797814987.1437497,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
