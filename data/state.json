@@ -567,7 +567,8 @@
    "target": 1518.2659999999998,
    "cost_rt": 0.008198347107438136,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0033983471074379157
   },
   {
    "t": 1797820001.0003338,
@@ -581,7 +582,8 @@
    "target": 46142.72,
    "cost_rt": 0.008002173570469999,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.003190801449771574
   },
   {
    "t": 1797820238.0004053,
@@ -610,21 +612,63 @@
    "cost_rt": 0.008006613253621578,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1797820651.0008776,
+   "coin": "ETH",
+   "price": 1508.165,
+   "high": 1519.3649999999998,
+   "low": 1506.075,
+   "drop": 0.008747075258413705,
+   "ofi": 0.48,
+   "stop": 1499.1209800000001,
+   "target": 1516.144,
+   "cost_rt": 0.008006630574240876,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1797820762.0006793,
+   "coin": "ETH",
+   "price": 1507.755,
+   "high": 1516.7150000000001,
+   "low": 1506.12,
+   "drop": 0.0069854916711447135,
+   "ofi": 0.468,
+   "stop": 1498.71344,
+   "target": 1514.1170000000002,
+   "cost_rt": 0.008006632377276142,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1797820774.0011299,
+   "coin": "BTC",
+   "price": 45868.149999999994,
+   "high": 46176.75,
+   "low": 45821.55,
+   "drop": 0.007692182754308111,
+   "ofi": 0.371,
+   "stop": 45592.9908,
+   "target": 46081.31999999999,
+   "cost_rt": 0.008002180162051413,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 67,
+ "cascades": 68,
  "skips": {
-  "for lille mål efter gebyr": 36
+  "for lille mål efter gebyr": 39
  },
  "liqs": {
-  "Gate": 782,
-  "Bybit": 612,
-  "OKX": 393,
-  "Binance": 556
+  "Gate": 786,
+  "Bybit": 616,
+  "OKX": 402,
+  "Binance": 564
  },
  "halted": null,
- "updated": 1797820635.9050622,
+ "updated": 1797820937.2158263,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
