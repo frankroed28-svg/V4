@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 21/12 15:43. Kører. Startet 20/12 13:22.
+Opdateret 21/12 15:48. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 21/12 15:43. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 246 |
-| Signaler | 99 |
+| Signaler | 101 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,17 +20,19 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 91 | -0.05% | 46% |
+| 15 min | 94 | -0.06% | 45% |
 | 1 time | 85 | -0.17% | 35% |
 | 4 timer | 73 | -0.56% | 23% |
 
-Ville have ramt: stop 61, mål 31, tid 1.
+Ville have ramt: stop 65, mål 31, tid 1.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 21/12 15:44 | ETH | 0.98% | 1,470 | for lille mål efter gebyr |
+| 21/12 15:44 | BTC | 0.89% | 44,667 | for lille mål efter gebyr |
 | 21/12 15:42 | ETH | 0.86% | 1,474 | for lille mål efter gebyr |
 | 21/12 15:42 | BTC | 0.95% | 44,769 | for lille mål efter gebyr |
 | 21/12 15:39 | ETH | 0.83% | 1,477 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 61, mål 31, tid 1.
 | 21/12 15:13 | BTC | 1.07% | 44,955 | for lille mål efter gebyr |
 | 21/12 15:13 | ETH | 0.79% | 1,484 | for lille mål efter gebyr |
 | 21/12 15:12 | ETH | 0.79% | 1,484 | for lille mål efter gebyr |
-| 21/12 15:09 | BTC | 0.61% | 45,103 | for lille mål efter gebyr |
-| 21/12 14:21 | ETH | 0.70% | 1,481 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 1895 |
-| Bybit | forbundet | 2007 |
-| Gate | forbundet | 2475 |
+| Binance | forbundet | 1906 |
+| Bybit | forbundet | 2038 |
+| Gate | forbundet | 2511 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 1170 |
+| OKX | forbundet | 1177 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 99 |
+| for lille mål efter gebyr | 101 |
