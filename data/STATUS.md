@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 21/12 03:27. Kører. Startet 20/12 13:22.
+Opdateret 21/12 03:32. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 21/12 03:27. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 63 |
-| Signaler | 34 |
+| Kaskader set | 65 |
+| Signaler | 36 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -22,7 +22,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 32 | -0.01% | 47% |
 | 1 time | 30 | -0.15% | 40% |
-| 4 timer | 8 | -1.30% | 0% |
+| 4 timer | 10 | -1.20% | 0% |
 
 Ville have ramt: stop 19, mål 11.
 
@@ -31,6 +31,8 @@ Ville have ramt: stop 19, mål 11.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 21/12 03:30 | ETH | 0.69% | 1,512 | for lille mål efter gebyr |
+| 21/12 03:30 | BTC | 0.57% | 45,970 | for lille mål efter gebyr |
 | 21/12 03:26 | BTC | 0.49% | 46,007 | for lille mål efter gebyr |
 | 21/12 03:26 | ETH | 0.62% | 1,512 | for lille mål efter gebyr |
 | 21/12 03:07 | ETH | 0.87% | 1,511 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 19, mål 11.
 | 21/12 02:02 | ETH | 0.58% | 1,522 | for lille mål efter gebyr |
 | 21/12 01:56 | ETH | 0.55% | 1,522 | for lille mål efter gebyr |
 | 21/12 01:56 | BTC | 0.66% | 45,931 | for lille mål efter gebyr |
-| 21/12 01:49 | BTC | 0.42% | 46,120 | for lille mål efter gebyr |
-| 21/12 01:46 | ETH | 0.52% | 1,527 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 525 |
-| Bybit | forbundet | 601 |
-| Gate | forbundet | 749 |
+| Binance | forbundet | 529 |
+| Bybit | forbundet | 602 |
+| Gate | forbundet | 751 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 362 |
+| OKX | forbundet | 367 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 34 |
+| for lille mål efter gebyr | 36 |
