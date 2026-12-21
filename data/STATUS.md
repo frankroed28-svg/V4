@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 21/12 18:54. Kører. Startet 20/12 13:22.
+Opdateret 21/12 18:59. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 21/12 18:54. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 274 |
-| Signaler | 115 |
+| Kaskader set | 276 |
+| Signaler | 117 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -21,16 +21,18 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
 | 15 min | 115 | -0.03% | 48% |
-| 1 time | 106 | -0.11% | 41% |
+| 1 time | 110 | -0.11% | 40% |
 | 4 timer | 85 | -0.50% | 26% |
 
-Ville have ramt: stop 65, mål 42, tid 1.
+Ville have ramt: stop 67, mål 42, tid 1.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 21/12 18:57 | BTC | 0.59% | 44,829 | for lille mål efter gebyr |
+| 21/12 18:56 | ETH | 0.44% | 1,478 | for lille mål efter gebyr |
 | 21/12 18:28 | BTC | 0.52% | 44,961 | for lille mål efter gebyr |
 | 21/12 18:21 | ETH | 0.48% | 1,478 | for lille mål efter gebyr |
 | 21/12 18:21 | BTC | 0.44% | 45,002 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 65, mål 42, tid 1.
 | 21/12 16:31 | ETH | 0.72% | 1,475 | for lille mål efter gebyr |
 | 21/12 16:26 | ETH | 0.51% | 1,477 | for lille mål efter gebyr |
 | 21/12 16:06 | ETH | 0.49% | 1,479 | for lille mål efter gebyr |
-| 21/12 16:05 | BTC | 0.45% | 45,063 | for lille mål efter gebyr |
-| 21/12 15:44 | ETH | 0.98% | 1,470 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 2275 |
-| Bybit | forbundet | 2242 |
-| Gate | forbundet | 2747 |
+| Binance | forbundet | 2294 |
+| Bybit | forbundet | 2273 |
+| Gate | forbundet | 2766 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 1471 |
+| OKX | forbundet | 1486 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 115 |
+| for lille mål efter gebyr | 117 |
