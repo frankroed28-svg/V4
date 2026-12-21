@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 21/12 07:43. Kører. Startet 20/12 13:22.
+Opdateret 21/12 07:48. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 21/12 07:43. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 110 |
-| Signaler | 50 |
+| Kaskader set | 111 |
+| Signaler | 51 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -22,7 +22,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 50 | -0.06% | 42% |
 | 1 time | 50 | -0.18% | 32% |
-| 4 timer | 39 | -0.71% | 15% |
+| 4 timer | 41 | -0.65% | 20% |
 
 Ville have ramt: stop 33, mål 17.
 
@@ -31,6 +31,7 @@ Ville have ramt: stop 33, mål 17.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 21/12 07:45 | ETH | 0.44% | 1,519 | for lille mål efter gebyr |
 | 21/12 05:14 | BTC | 0.52% | 45,435 | for lille mål efter gebyr |
 | 21/12 04:34 | ETH | 0.57% | 1,504 | for lille mål efter gebyr |
 | 21/12 04:34 | BTC | 0.52% | 45,583 | for lille mål efter gebyr |
@@ -45,15 +46,14 @@ Ville have ramt: stop 33, mål 17.
 | 21/12 03:39 | BTC | 0.77% | 45,868 | for lille mål efter gebyr |
 | 21/12 03:39 | ETH | 0.70% | 1,508 | for lille mål efter gebyr |
 | 21/12 03:37 | ETH | 0.87% | 1,508 | for lille mål efter gebyr |
-| 21/12 03:30 | ETH | 0.69% | 1,512 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 894 |
+| Binance | forbundet | 897 |
 | Bybit | forbundet | 918 |
-| Gate | forbundet | 1266 |
+| Gate | forbundet | 1267 |
 | Kraken | forbundet |  |
 | OKX | forbundet | 663 |
 
@@ -61,4 +61,4 @@ Ville have ramt: stop 33, mål 17.
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 50 |
+| for lille mål efter gebyr | 51 |
