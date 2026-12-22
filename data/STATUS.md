@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 22/12 10:30. Kører. Startet 20/12 13:22.
+Opdateret 22/12 10:35. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 22/12 10:30. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 452 |
-| Signaler | 169 |
+| Kaskader set | 456 |
+| Signaler | 171 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -22,7 +22,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 169 | -0.05% | 49% |
 | 1 time | 169 | -0.17% | 38% |
-| 4 timer | 147 | -0.31% | 33% |
+| 4 timer | 149 | -0.29% | 34% |
 
 Ville have ramt: stop 100, mål 68, tid 1.
 
@@ -31,6 +31,8 @@ Ville have ramt: stop 100, mål 68, tid 1.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 22/12 10:35 | BTC | 0.60% | 45,401 | for lille mål efter gebyr |
+| 22/12 10:34 | ETH | 0.89% | 1,466 | for lille mål efter gebyr |
 | 22/12 09:06 | ETH | 0.43% | 1,448 | for lille mål efter gebyr |
 | 22/12 08:47 | ETH | 0.41% | 1,450 | for lille mål efter gebyr |
 | 22/12 08:05 | ETH | 0.57% | 1,448 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 100, mål 68, tid 1.
 | 22/12 07:32 | ETH | 0.56% | 1,459 | for lille mål efter gebyr |
 | 22/12 07:04 | BTC | 0.43% | 44,704 | for lille mål efter gebyr |
 | 22/12 06:53 | BTC | 0.63% | 44,750 | for lille mål efter gebyr |
-| 22/12 06:53 | ETH | 0.74% | 1,458 | for lille mål efter gebyr |
-| 22/12 06:51 | ETH | 0.79% | 1,458 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3798 |
-| Bybit | forbundet | 3713 |
-| Gate | forbundet | 4712 |
+| Binance | forbundet | 3827 |
+| Bybit | forbundet | 3727 |
+| Gate | forbundet | 4741 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 2513 |
+| OKX | forbundet | 2527 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 169 |
+| for lille mål efter gebyr | 171 |
