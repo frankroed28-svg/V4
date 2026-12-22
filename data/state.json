@@ -3591,21 +3591,35 @@
    "done": false,
    "outcome": "mål",
    "r15m": 0.0035674225714943386
+  },
+  {
+   "t": 1797962415.001629,
+   "coin": "ETH",
+   "price": 1461.23,
+   "high": 1465.155,
+   "low": 1459.075,
+   "drop": 0.004149731598363264,
+   "ofi": 0.268,
+   "stop": 1452.52226,
+   "target": 1464.9379999999999,
+   "cost_rt": 0.00808212259534768,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
  "cascades": 611,
  "skips": {
-  "for lille mål efter gebyr": 201
+  "for lille mål efter gebyr": 202
  },
  "liqs": {
   "Gate": 5354,
-  "Bybit": 4239,
-  "OKX": 3132,
-  "Binance": 4722
+  "Bybit": 4240,
+  "OKX": 3142,
+  "Binance": 4725
  },
  "halted": null,
- "updated": 1797962230.0575001,
+ "updated": 1797962531.3972957,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
