@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 22/12 06:25. Kører. Startet 20/12 13:22.
+Opdateret 22/12 06:30. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 22/12 06:25. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 397 |
-| Signaler | 140 |
+| Kaskader set | 403 |
+| Signaler | 147 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -24,13 +24,20 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | 1 time | 131 | -0.07% | 44% |
 | 4 timer | 130 | -0.28% | 32% |
 
-Ville have ramt: stop 82, mål 56, tid 1.
+Ville have ramt: stop 86, mål 56, tid 1.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 22/12 06:29 | BTC | 1.45% | 44,996 | for lille mål efter gebyr |
+| 22/12 06:29 | ETH | 1.87% | 1,466 | for lille mål efter gebyr |
+| 22/12 06:27 | ETH | 1.61% | 1,469 | for lille mål efter gebyr |
+| 22/12 06:27 | BTC | 1.20% | 45,100 | for lille mål efter gebyr |
+| 22/12 06:27 | BTC | 1.01% | 45,190 | for lille mål efter gebyr |
+| 22/12 06:26 | ETH | 1.25% | 1,475 | for lille mål efter gebyr |
+| 22/12 06:26 | ETH | 1.22% | 1,476 | for lille mål efter gebyr |
 | 22/12 06:24 | ETH | 1.03% | 1,478 | for lille mål efter gebyr |
 | 22/12 06:04 | ETH | 0.57% | 1,488 | for lille mål efter gebyr |
 | 22/12 06:02 | ETH | 0.55% | 1,489 | for lille mål efter gebyr |
@@ -39,26 +46,19 @@ Ville have ramt: stop 82, mål 56, tid 1.
 | 22/12 05:40 | BTC | 0.45% | 45,610 | for lille mål efter gebyr |
 | 22/12 05:40 | ETH | 0.80% | 1,493 | for lille mål efter gebyr |
 | 22/12 05:34 | ETH | 0.59% | 1,497 | for lille mål efter gebyr |
-| 22/12 05:31 | ETH | 0.72% | 1,497 | for lille mål efter gebyr |
-| 22/12 03:55 | BTC | 0.43% | 45,403 | for lille mål efter gebyr |
-| 22/12 02:11 | ETH | 0.56% | 1,478 | for lille mål efter gebyr |
-| 22/12 02:11 | BTC | 0.55% | 44,825 | for lille mål efter gebyr |
-| 22/12 02:06 | BTC | 0.68% | 44,847 | for lille mål efter gebyr |
-| 22/12 02:06 | ETH | 0.73% | 1,479 | for lille mål efter gebyr |
-| 22/12 02:02 | BTC | 0.55% | 44,900 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3257 |
-| Bybit | forbundet | 3235 |
-| Gate | forbundet | 3980 |
+| Binance | forbundet | 3315 |
+| Bybit | forbundet | 3296 |
+| Gate | forbundet | 4104 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 2138 |
+| OKX | forbundet | 2180 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 140 |
+| for lille mål efter gebyr | 147 |
