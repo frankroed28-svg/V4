@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 22/12 06:35. Kører. Startet 20/12 13:22.
+Opdateret 22/12 06:40. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 22/12 06:35. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 406 |
-| Signaler | 149 |
+| Kaskader set | 408 |
+| Signaler | 153 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,17 +20,21 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 139 | -0.02% | 52% |
-| 1 time | 133 | -0.10% | 44% |
+| 15 min | 140 | -0.03% | 51% |
+| 1 time | 135 | -0.12% | 43% |
 | 4 timer | 130 | -0.28% | 32% |
 
-Ville have ramt: stop 87, mål 56, tid 1.
+Ville have ramt: stop 90, mål 56, tid 1.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 22/12 06:38 | BTC | 1.62% | 44,887 | for lille mål efter gebyr |
+| 22/12 06:37 | ETH | 2.15% | 1,460 | for lille mål efter gebyr |
+| 22/12 06:36 | ETH | 2.02% | 1,463 | for lille mål efter gebyr |
+| 22/12 06:36 | BTC | 1.47% | 44,907 | for lille mål efter gebyr |
 | 22/12 06:32 | BTC | 1.70% | 44,905 | for lille mål efter gebyr |
 | 22/12 06:31 | ETH | 1.86% | 1,465 | for lille mål efter gebyr |
 | 22/12 06:29 | BTC | 1.45% | 44,996 | for lille mål efter gebyr |
@@ -42,23 +46,19 @@ Ville have ramt: stop 87, mål 56, tid 1.
 | 22/12 06:26 | ETH | 1.22% | 1,476 | for lille mål efter gebyr |
 | 22/12 06:24 | ETH | 1.03% | 1,478 | for lille mål efter gebyr |
 | 22/12 06:04 | ETH | 0.57% | 1,488 | for lille mål efter gebyr |
-| 22/12 06:02 | ETH | 0.55% | 1,489 | for lille mål efter gebyr |
-| 22/12 05:59 | ETH | 0.48% | 1,490 | for lille mål efter gebyr |
-| 22/12 05:42 | ETH | 0.69% | 1,495 | for lille mål efter gebyr |
-| 22/12 05:40 | BTC | 0.45% | 45,610 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 3350 |
-| Bybit | forbundet | 3335 |
-| Gate | forbundet | 4162 |
+| Binance | forbundet | 3374 |
+| Bybit | forbundet | 3400 |
+| Gate | forbundet | 4248 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 2205 |
+| OKX | forbundet | 2226 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 149 |
+| for lille mål efter gebyr | 153 |
