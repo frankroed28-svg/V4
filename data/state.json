@@ -2442,7 +2442,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": -0.004037937206229136,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r1t": -0.019135874747001624
   },
   {
    "t": 1797915588.0005333,
@@ -2521,7 +2522,8 @@
    "cost_rt": 0.008250744609837924,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": -0.005983986229377014
   },
   {
    "t": 1797917216.0006726,
@@ -2536,7 +2538,8 @@
    "cost_rt": 0.00810849664338515,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": -0.0067640876110395265
   },
   {
    "t": 1797917224.0007262,
@@ -2551,7 +2554,8 @@
    "cost_rt": 0.008316444141523622,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": -0.0062757733242013725
   },
   {
    "t": 1797917275.0007296,
@@ -2566,7 +2570,8 @@
    "cost_rt": 0.00805099806539954,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": -0.004024412552176004
   },
   {
    "t": 1797917275.000814,
@@ -2581,7 +2586,8 @@
    "cost_rt": 0.0081701519456875,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": -0.0022153783328513477
   },
   {
    "t": 1797917348.000337,
@@ -2596,7 +2602,8 @@
    "cost_rt": 0.008013638192393967,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": -0.001735459982133869
   },
   {
    "t": 1797917355.0009108,
@@ -2610,7 +2617,8 @@
    "target": 45400.2,
    "cost_rt": 0.008375591028041408,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.002709144752559789
   },
   {
    "t": 1797917487.0007079,
@@ -2704,13 +2712,13 @@
   "for lille mål efter gebyr": 153
  },
  "liqs": {
-  "Gate": 4248,
+  "Gate": 4250,
   "Bybit": 3400,
-  "OKX": 2226,
-  "Binance": 3374
+  "OKX": 2227,
+  "Binance": 3375
  },
  "halted": null,
- "updated": 1797918056.5836642,
+ "updated": 1797918357.9874792,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
