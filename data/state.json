@@ -4886,7 +4886,8 @@
    "cost_rt": 0.008002121297937325,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": -0.0002842539236055375
+   "r15m": -0.0002842539236055375,
+   "outcome": "mål"
   },
   {
    "t": 1798018553.0010788,
@@ -4917,7 +4918,8 @@
    "cost_rt": 0.008006602425070723,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "mål"
+   "outcome": "mål",
+   "r15m": 0.002779620954776796
   }
  ],
  "since": 1797769377.234414,
@@ -4929,10 +4931,10 @@
   "Gate": 9185,
   "Bybit": 8435,
   "OKX": 5436,
-  "Binance": 7320
+  "Binance": 7321
  },
  "halted": null,
- "updated": 1798020791.0564375,
+ "updated": 1798021092.3774652,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
