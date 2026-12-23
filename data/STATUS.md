@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 23/12 06:28. Kører. Startet 20/12 13:22.
+Opdateret 23/12 06:33. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 23/12 06:28. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 762 |
-| Signaler | 262 |
+| Kaskader set | 763 |
+| Signaler | 264 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -22,7 +22,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 260 | -0.04% | 48% |
 | 1 time | 258 | -0.17% | 39% |
-| 4 timer | 233 | -0.05% | 40% |
+| 4 timer | 235 | -0.06% | 40% |
 
 Ville have ramt: stop 144, mål 113, tid 1.
 
@@ -31,6 +31,8 @@ Ville have ramt: stop 144, mål 113, tid 1.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 23/12 06:32 | BTC | 0.45% | 46,997 | for lille mål efter gebyr |
+| 23/12 06:28 | BTC | 0.49% | 46,982 | for lille mål efter gebyr |
 | 23/12 06:28 | ETH | 0.53% | 1,516 | for lille mål efter gebyr |
 | 23/12 06:20 | ETH | 0.43% | 1,518 | for lille mål efter gebyr |
 | 23/12 06:03 | BTC | 0.45% | 47,187 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 144, mål 113, tid 1.
 | 23/12 04:15 | BTC | 0.57% | 47,222 | for lille mål efter gebyr |
 | 23/12 03:35 | ETH | 0.57% | 1,507 | for lille mål efter gebyr |
 | 23/12 03:35 | BTC | 0.60% | 46,751 | for lille mål efter gebyr |
-| 23/12 03:30 | BTC | 0.68% | 46,756 | for lille mål efter gebyr |
-| 23/12 03:30 | ETH | 0.76% | 1,507 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7052 |
+| Binance | forbundet | 7053 |
 | Bybit | forbundet | 8316 |
 | Gate | forbundet | 8989 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 5263 |
+| OKX | forbundet | 5269 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 262 |
+| for lille mål efter gebyr | 264 |
