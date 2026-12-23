@@ -4305,7 +4305,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "mål",
-   "r15m": 0.002723871256735677
+   "r15m": 0.002723871256735677,
+   "r1t": -0.004627616826739289
   },
   {
    "t": 1797990171.0004737,
@@ -4321,7 +4322,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.0012943184723646084,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r1t": -0.003679259395213963
   },
   {
    "t": 1797990654.0011153,
@@ -4368,7 +4370,8 @@
    "cost_rt": 0.008014973566307858,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": 0.0027850833332441205
+   "r15m": 0.0027850833332441205,
+   "outcome": "mål"
   },
   {
    "t": 1797991602.000605,
@@ -4383,7 +4386,8 @@
    "cost_rt": 0.008312264348380578,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": 0.005248698621718173
+   "r15m": 0.005248698621718173,
+   "outcome": "mål"
   },
   {
    "t": 1797991640.0004408,
@@ -4398,7 +4402,8 @@
    "cost_rt": 0.008002135900971057,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": 0.0021551240798274307
+   "r15m": 0.0021551240798274307,
+   "outcome": "mål"
   },
   {
    "t": 1797993027.001291,
@@ -4412,7 +4417,9 @@
    "target": 1514.099,
    "cost_rt": 0.008006635017632553,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": 0.004027455702963367,
+   "outcome": "mål"
   },
   {
    "t": 1797993042.0009875,
@@ -4427,7 +4434,8 @@
    "cost_rt": 0.008002138746929531,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "mål"
+   "outcome": "mål",
+   "r15m": 0.005209987520411463
   },
   {
    "t": 1797993356.0006766,
@@ -4466,13 +4474,13 @@
   "for lille mål efter gebyr": 251
  },
  "liqs": {
-  "Gate": 8820,
-  "Bybit": 8206,
-  "OKX": 4964,
-  "Binance": 6786
+  "Gate": 8850,
+  "Bybit": 8230,
+  "OKX": 4997,
+  "Binance": 6822
  },
  "halted": null,
- "updated": 1797993749.4251552,
+ "updated": 1797994051.1211846,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
