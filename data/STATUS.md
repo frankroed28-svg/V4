@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 23/12 15:48. Kører. Startet 20/12 13:22.
+Opdateret 23/12 15:53. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 23/12 15:48. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 845 |
-| Signaler | 291 |
+| Kaskader set | 846 |
+| Signaler | 292 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,17 +20,18 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 288 | -0.04% | 49% |
-| 1 time | 279 | -0.17% | 39% |
+| 15 min | 290 | -0.04% | 49% |
+| 1 time | 281 | -0.17% | 39% |
 | 4 timer | 274 | -0.02% | 44% |
 
-Ville have ramt: stop 158, mål 128, tid 2.
+Ville have ramt: stop 158, mål 129, tid 2.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 23/12 15:52 | BTC | 0.50% | 46,469 | for lille mål efter gebyr |
 | 23/12 15:40 | ETH | 1.14% | 1,486 | for lille mål efter gebyr |
 | 23/12 15:35 | ETH | 1.51% | 1,488 | for lille mål efter gebyr |
 | 23/12 15:35 | BTC | 1.41% | 46,284 | for lille mål efter gebyr |
@@ -45,20 +46,19 @@ Ville have ramt: stop 158, mål 128, tid 2.
 | 23/12 14:48 | ETH | 0.49% | 1,505 | for lille mål efter gebyr |
 | 23/12 14:46 | BTC | 1.04% | 46,826 | for lille mål efter gebyr |
 | 23/12 14:46 | ETH | 1.00% | 1,505 | for lille mål efter gebyr |
-| 23/12 14:34 | BTC | 0.91% | 46,952 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7806 |
-| Bybit | forbundet | 8996 |
-| Gate | forbundet | 9909 |
+| Binance | forbundet | 7832 |
+| Bybit | forbundet | 9003 |
+| Gate | forbundet | 9927 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 5684 |
+| OKX | forbundet | 5702 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 291 |
+| for lille mål efter gebyr | 292 |
