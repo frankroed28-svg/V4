@@ -4641,10 +4641,11 @@
    "target": 1521.286,
    "cost_rt": 0.008006600638281717,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": -0.0003564344672130071,
    "outcome": "mål",
-   "r1t": 0.004633648073768759
+   "r1t": 0.004633648073768759,
+   "r4t": 0.0074818234923317295
   },
   {
    "t": 1798002121.0005648,
@@ -4793,7 +4794,7 @@
   "Binance": 7168
  },
  "halted": null,
- "updated": 1798010847.3890474,
+ "updated": 1798011148.6388962,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
