@@ -4935,10 +4935,10 @@
   "Gate": 9188,
   "Bybit": 8440,
   "OKX": 5444,
-  "Binance": 7326
+  "Binance": 7327
  },
  "halted": null,
- "updated": 1798022599.0020947,
+ "updated": 1798022900.2749412,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
