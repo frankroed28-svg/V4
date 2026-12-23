@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 23/12 07:32. Kører. Startet 20/12 13:22.
+Opdateret 23/12 07:37. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 23/12 07:32. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 770 |
-| Signaler | 264 |
+| Signaler | 266 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -22,7 +22,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 264 | -0.03% | 48% |
 | 1 time | 264 | -0.16% | 39% |
-| 4 timer | 249 | -0.04% | 41% |
+| 4 timer | 251 | -0.04% | 41% |
 
 Ville have ramt: stop 144, mål 117, tid 1.
 
@@ -31,6 +31,8 @@ Ville have ramt: stop 144, mål 117, tid 1.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 23/12 07:37 | BTC | 0.44% | 47,083 | for lille mål efter gebyr |
+| 23/12 07:37 | ETH | 0.54% | 1,518 | for lille mål efter gebyr |
 | 23/12 06:32 | BTC | 0.45% | 46,997 | for lille mål efter gebyr |
 | 23/12 06:28 | BTC | 0.49% | 46,982 | for lille mål efter gebyr |
 | 23/12 06:28 | ETH | 0.53% | 1,516 | for lille mål efter gebyr |
@@ -44,16 +46,14 @@ Ville have ramt: stop 144, mål 117, tid 1.
 | 23/12 04:19 | ETH | 0.55% | 1,519 | for lille mål efter gebyr |
 | 23/12 04:17 | ETH | 0.53% | 1,521 | for lille mål efter gebyr |
 | 23/12 04:15 | BTC | 0.57% | 47,222 | for lille mål efter gebyr |
-| 23/12 03:35 | ETH | 0.57% | 1,507 | for lille mål efter gebyr |
-| 23/12 03:35 | BTC | 0.60% | 46,751 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 7089 |
-| Bybit | forbundet | 8325 |
-| Gate | forbundet | 9016 |
+| Binance | forbundet | 7098 |
+| Bybit | forbundet | 8326 |
+| Gate | forbundet | 9017 |
 | Kraken | forbundet |  |
 | OKX | forbundet | 5300 |
 
@@ -61,4 +61,4 @@ Ville have ramt: stop 144, mål 117, tid 1.
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 264 |
+| for lille mål efter gebyr | 266 |
