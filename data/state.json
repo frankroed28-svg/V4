@@ -3885,10 +3885,11 @@
    "target": 1551.997,
    "cost_rt": 0.008110022748821348,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": -0.0002329893504450231,
    "outcome": "stop",
-   "r1t": -0.008785640089700952
+   "r1t": -0.008785640089700952,
+   "r4t": -0.01898539609807559
   },
   {
    "t": 1797984419.0010061,
@@ -4588,22 +4589,23 @@
    "target": 1521.286,
    "cost_rt": 0.008006600638281717,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0003564344672130071
   }
  ],
  "since": 1797769377.234414,
- "cascades": 717,
+ "cascades": 727,
  "skips": {
   "for lille mål efter gebyr": 258
  },
  "liqs": {
-  "Gate": 8912,
+  "Gate": 8913,
   "Bybit": 8274,
-  "OKX": 5086,
-  "Binance": 6919
+  "OKX": 5112,
+  "Binance": 6921
  },
  "halted": null,
- "updated": 1797997370.396783,
+ "updated": 1797997672.0688999,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
