@@ -5253,10 +5253,11 @@
    "target": 46608.1,
    "cost_rt": 0.008002151979229065,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "outcome": "mål",
    "r15m": 0.0038369789654788544,
-   "r1t": 0.004305034447807277
+   "r1t": 0.004305034447807277,
+   "r4t": 0.009346045791965851
   },
   {
    "t": 1798038504.001106,
@@ -5452,7 +5453,7 @@
   "Binance": 8287
  },
  "halted": null,
- "updated": 1798051712.0851953,
+ "updated": 1798052013.6469684,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
