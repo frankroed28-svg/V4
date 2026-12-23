@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 23/12 06:03. Kører. Startet 20/12 13:22.
+Opdateret 23/12 06:08. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 23/12 06:03. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 746 |
-| Signaler | 259 |
+| Signaler | 260 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -31,6 +31,7 @@ Ville have ramt: stop 144, mål 113, tid 1.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 23/12 06:03 | BTC | 0.45% | 47,187 | for lille mål efter gebyr |
 | 23/12 06:02 | ETH | 0.54% | 1,521 | for lille mål efter gebyr |
 | 23/12 04:30 | ETH | 0.69% | 1,515 | for lille mål efter gebyr |
 | 23/12 04:27 | ETH | 0.67% | 1,515 | for lille mål efter gebyr |
@@ -45,7 +46,6 @@ Ville have ramt: stop 144, mål 113, tid 1.
 | 23/12 03:30 | ETH | 0.76% | 1,507 | for lille mål efter gebyr |
 | 23/12 03:07 | BTC | 1.14% | 46,819 | for lille mål efter gebyr |
 | 23/12 03:06 | ETH | 1.49% | 1,505 | for lille mål efter gebyr |
-| 23/12 03:05 | BTC | 1.11% | 46,749 | for lille mål efter gebyr |
 
 ## Datakilder
 
@@ -55,10 +55,10 @@ Ville have ramt: stop 144, mål 113, tid 1.
 | Bybit | forbundet | 8296 |
 | Gate | forbundet | 8971 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 5216 |
+| OKX | forbundet | 5217 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 259 |
+| for lille mål efter gebyr | 260 |
