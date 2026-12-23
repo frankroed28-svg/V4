@@ -4938,17 +4938,17 @@
   "Gate": 9209,
   "Bybit": 8451,
   "OKX": 5454,
-  "Binance": 7378
+  "Binance": 7379
  },
  "halted": null,
- "updated": 1798026371.2683122,
- "running": false,
+ "updated": 1798026449.6820843,
+ "running": true,
  "feeds": {
+  "Kraken": "forbundet",
+  "Bybit": "forbundet",
   "Binance": "forbundet",
   "OKX": "forbundet",
-  "Bybit": "forbundet",
-  "Gate": "forbundet",
-  "Kraken": "forbundet"
+  "Gate": "forbundet"
  },
  "equity": 1000.0
 }
