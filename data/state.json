@@ -4941,11 +4941,11 @@
  "liqs": {
   "Gate": 9241,
   "Bybit": 8470,
-  "OKX": 5477,
-  "Binance": 7420
+  "OKX": 5478,
+  "Binance": 7423
  },
  "halted": null,
- "updated": 1798029163.2893453,
+ "updated": 1798029464.6513293,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
