@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 23/12 05:48. Kører. Startet 20/12 13:22.
+Opdateret 23/12 05:53. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,7 +9,7 @@ Opdateret 23/12 05:48. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 735 |
+| Kaskader set | 737 |
 | Signaler | 258 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
@@ -22,7 +22,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 |---|---|---|---|
 | 15 min | 258 | -0.04% | 48% |
 | 1 time | 258 | -0.17% | 39% |
-| 4 timer | 228 | -0.05% | 40% |
+| 4 timer | 229 | -0.05% | 40% |
 
 Ville have ramt: stop 144, mål 113, tid 1.
 
@@ -51,9 +51,9 @@ Ville have ramt: stop 144, mål 113, tid 1.
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 6998 |
+| Binance | forbundet | 7002 |
 | Bybit | forbundet | 8294 |
-| Gate | forbundet | 8956 |
+| Gate | forbundet | 8959 |
 | Kraken | forbundet |  |
 | OKX | forbundet | 5200 |
 
