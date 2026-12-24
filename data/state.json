@@ -5787,7 +5787,8 @@
    "target": 48154.799999999996,
    "cost_rt": 0.008002084547147736,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": 0.002090800789209535
   }
  ],
  "since": 1797769377.234414,
@@ -5799,10 +5800,10 @@
   "Gate": 11561,
   "Bybit": 10171,
   "OKX": 6731,
-  "Binance": 9324
+  "Binance": 9325
  },
  "halted": null,
- "updated": 1798103111.482398,
+ "updated": 1798103412.8292966,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
