@@ -6063,21 +6063,91 @@
    "cost_rt": 0.008006394700072575,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1798122670.0012324,
+   "coin": "BTC",
+   "price": 48211.2,
+   "high": 48607.25,
+   "low": 48147.2,
+   "drop": 0.009464637476919655,
+   "ofi": 0.482,
+   "stop": 47929.5866,
+   "target": 48494.93,
+   "cost_rt": 0.008319427850789889,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798122688.0003784,
+   "coin": "ETH",
+   "price": 1563.2649999999999,
+   "high": 1574.29,
+   "low": 1556.335,
+   "drop": 0.011405141365313842,
+   "ofi": 0.346,
+   "stop": 1553.22233,
+   "target": 1574.283,
+   "cost_rt": 0.0083134465365757,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798122690.00039,
+   "coin": "BTC",
+   "price": 48294.2,
+   "high": 48607.25,
+   "low": 48225.850000000006,
+   "drop": 0.007846566098678575,
+   "ofi": 0.529,
+   "stop": 48012.2874,
+   "target": 48530.939999999995,
+   "cost_rt": 0.008327161439675896,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798122887.0004022,
+   "coin": "BTC",
+   "price": 48173.4,
+   "high": 48489.149999999994,
+   "low": 48115.95,
+   "drop": 0.007696567170181311,
+   "ofi": 0.388,
+   "stop": 47890.8206,
+   "target": 48403.82,
+   "cost_rt": 0.008269858469611861,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798122893.0009093,
+   "coin": "ETH",
+   "price": 1560.305,
+   "high": 1568.7849999999999,
+   "low": 1557.985,
+   "drop": 0.006884308557259252,
+   "ofi": 0.3,
+   "stop": 1551.10718,
+   "target": 1566.95,
+   "cost_rt": 0.008211497111141686,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 968,
+ "cascades": 971,
  "skips": {
-  "for lille mål efter gebyr": 338
+  "for lille mål efter gebyr": 343
  },
  "liqs": {
-  "Gate": 12092,
-  "Bybit": 10597,
-  "OKX": 6972,
-  "Binance": 9841
+  "Gate": 12105,
+  "Bybit": 10605,
+  "OKX": 6981,
+  "Binance": 9867
  },
  "halted": null,
- "updated": 1798122636.742631,
+ "updated": 1798122938.3341694,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
