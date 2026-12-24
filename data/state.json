@@ -6819,10 +6819,11 @@
    "target": 1554.056,
    "cost_rt": 0.008155298593900654,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": -0.0008832607528097558,
    "outcome": "stop",
-   "r1t": -0.00783287282986389
+   "r1t": -0.00783287282986389,
+   "r4t": 0.007561100290537803
   },
   {
    "t": 1798138053.0011513,
@@ -7091,22 +7092,65 @@
    "target": 49410.259999999995,
    "cost_rt": 0.008002030285772845,
    "traded": "for lille mål efter gebyr",
+   "done": false,
+   "outcome": "stop"
+  },
+  {
+   "t": 1798152142.0009654,
+   "coin": "BTC",
+   "price": 48985.649999999994,
+   "high": 49461.149999999994,
+   "low": 48932.8,
+   "drop": 0.01068212122039199,
+   "ofi": 0.378,
+   "stop": 48691.7858,
+   "target": 49302.70999999999,
+   "cost_rt": 0.008002041414169223,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798152208.0005538,
+   "coin": "BTC",
+   "price": 48933.850000000006,
+   "high": 49461.149999999994,
+   "low": 48883.05,
+   "drop": 0.011687961157393052,
+   "ofi": 0.527,
+   "stop": 48640.2966,
+   "target": 49280.759999999995,
+   "cost_rt": 0.008002043575152957,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798152221.0013885,
+   "coin": "ETH",
+   "price": 1553.46,
+   "high": 1567.2849999999999,
+   "low": 1551.48,
+   "drop": 0.010084317785214455,
+   "ofi": 0.326,
+   "stop": 1544.2883399999998,
+   "target": 1563.0929999999998,
+   "cost_rt": 0.008193117299447656,
+   "traded": "for lille mål efter gebyr",
    "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1067,
+ "cascades": 1068,
  "skips": {
-  "for lille mål efter gebyr": 395
+  "for lille mål efter gebyr": 398
  },
  "liqs": {
-  "Gate": 14553,
-  "Bybit": 12705,
-  "OKX": 8146,
-  "Binance": 11374
+  "Gate": 14560,
+  "Bybit": 12716,
+  "OKX": 8163,
+  "Binance": 11392
  },
  "halted": null,
- "updated": 1798152061.388767,
+ "updated": 1798152363.0088546,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
