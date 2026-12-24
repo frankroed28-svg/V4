@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 24/12 21:16. Kører. Startet 20/12 13:22.
+Opdateret 24/12 21:21. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 24/12 21:16. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 1053 |
-| Signaler | 392 |
+| Kaskader set | 1056 |
+| Signaler | 393 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,17 +20,18 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 390 | -0.02% | 50% |
+| 15 min | 391 | -0.02% | 50% |
 | 1 time | 385 | -0.11% | 43% |
-| 4 timer | 353 | +0.08% | 51% |
+| 4 timer | 355 | +0.06% | 51% |
 
-Ville have ramt: stop 195, mål 187, tid 3.
+Ville have ramt: stop 195, mål 191, tid 3.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 24/12 21:18 | BTC | 0.51% | 48,225 | for lille mål efter gebyr |
 | 24/12 21:13 | BTC | 0.49% | 48,234 | for lille mål efter gebyr |
 | 24/12 21:02 | ETH | 0.57% | 1,529 | for lille mål efter gebyr |
 | 24/12 20:51 | ETH | 0.51% | 1,533 | for lille mål efter gebyr |
@@ -45,20 +46,19 @@ Ville have ramt: stop 195, mål 187, tid 3.
 | 24/12 19:47 | BTC | 0.81% | 48,509 | for lille mål efter gebyr |
 | 24/12 19:47 | ETH | 1.21% | 1,540 | for lille mål efter gebyr |
 | 24/12 19:41 | ETH | 0.91% | 1,545 | for lille mål efter gebyr |
-| 24/12 19:39 | ETH | 0.84% | 1,545 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 11143 |
-| Bybit | forbundet | 12442 |
-| Gate | forbundet | 14354 |
+| Binance | forbundet | 11165 |
+| Bybit | forbundet | 12459 |
+| Gate | forbundet | 14365 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 7955 |
+| OKX | forbundet | 7965 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 392 |
+| for lille mål efter gebyr | 393 |
