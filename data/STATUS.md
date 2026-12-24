@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 24/12 20:46. Kører. Startet 20/12 13:22.
+Opdateret 24/12 20:51. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 24/12 20:46. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 1042 |
-| Signaler | 388 |
+| Kaskader set | 1044 |
+| Signaler | 390 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -21,8 +21,8 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
 | 15 min | 386 | -0.02% | 50% |
-| 1 time | 379 | -0.11% | 44% |
-| 4 timer | 351 | +0.09% | 52% |
+| 1 time | 381 | -0.11% | 44% |
+| 4 timer | 353 | +0.08% | 51% |
 
 Ville have ramt: stop 190, mål 187, tid 3.
 
@@ -31,6 +31,8 @@ Ville have ramt: stop 190, mål 187, tid 3.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 24/12 20:51 | ETH | 0.51% | 1,533 | for lille mål efter gebyr |
+| 24/12 20:50 | BTC | 0.48% | 48,324 | for lille mål efter gebyr |
 | 24/12 20:45 | BTC | 0.44% | 48,345 | for lille mål efter gebyr |
 | 24/12 20:45 | ETH | 0.46% | 1,534 | for lille mål efter gebyr |
 | 24/12 20:30 | ETH | 0.45% | 1,535 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: stop 190, mål 187, tid 3.
 | 24/12 19:39 | ETH | 0.84% | 1,545 | for lille mål efter gebyr |
 | 24/12 19:36 | BTC | 1.00% | 48,581 | for lille mål efter gebyr |
 | 24/12 19:36 | ETH | 1.10% | 1,546 | for lille mål efter gebyr |
-| 24/12 19:24 | ETH | 1.24% | 1,553 | for lille mål efter gebyr |
-| 24/12 19:24 | BTC | 1.21% | 48,774 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 11076 |
-| Bybit | forbundet | 12376 |
-| Gate | forbundet | 14267 |
+| Binance | forbundet | 11084 |
+| Bybit | forbundet | 12386 |
+| Gate | forbundet | 14279 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 7913 |
+| OKX | forbundet | 7920 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 388 |
+| for lille mål efter gebyr | 390 |
