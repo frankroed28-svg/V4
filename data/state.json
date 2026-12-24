@@ -6416,21 +6416,49 @@
    "done": false,
    "outcome": "mål",
    "r15m": 0.0039633061553208115
+  },
+  {
+   "t": 1798133682.0005043,
+   "coin": "ETH",
+   "price": 1578.745,
+   "high": 1583.105,
+   "low": 1576.415,
+   "drop": 0.0042258725732026966,
+   "ofi": 0.304,
+   "stop": 1569.50612,
+   "target": 1582.9940000000001,
+   "cost_rt": 0.008297704822501435,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798133693.0012984,
+   "coin": "BTC",
+   "price": 49633.75,
+   "high": 49854.55,
+   "low": 49580.95,
+   "drop": 0.005487964488697738,
+   "ofi": 0.362,
+   "stop": 49335.997200000005,
+   "target": 49797.96000000001,
+   "cost_rt": 0.008002014758103223,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 998,
+ "cascades": 1000,
  "skips": {
-  "for lille mål efter gebyr": 358
+  "for lille mål efter gebyr": 360
  },
  "liqs": {
-  "Gate": 13792,
-  "Bybit": 11941,
-  "OKX": 7669,
-  "Binance": 10772
+  "Gate": 13795,
+  "Bybit": 11948,
+  "OKX": 7673,
+  "Binance": 10781
  },
  "halted": null,
- "updated": 1798133444.7180946,
+ "updated": 1798133746.3546872,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
