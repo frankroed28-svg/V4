@@ -6089,7 +6089,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "mål",
-   "r15m": 0.007987770476569844
+   "r15m": 0.007987770476569844,
+   "r1t": 0.025291840900039997
   },
   {
    "t": 1798122688.0003784,
@@ -6105,7 +6106,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.003224021519064202,
-   "outcome": "mål"
+   "outcome": "mål",
+   "r1t": 0.015474023917889879
   },
   {
    "t": 1798122690.00039,
@@ -6121,7 +6123,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "mål",
-   "r15m": 0.00586095224685379
+   "r15m": 0.00586095224685379,
+   "r1t": 0.023728522265613616
   },
   {
    "t": 1798122887.0004022,
@@ -6137,7 +6140,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "mål",
-   "r15m": 0.009387960990920208
+   "r15m": 0.009387960990920208,
+   "r1t": 0.02753698098950874
   },
   {
    "t": 1798122893.0009093,
@@ -6153,7 +6157,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "mål",
-   "r15m": 0.006107780209638536
+   "r15m": 0.006107780209638536,
+   "r1t": 0.018400248669330654
   },
   {
    "t": 1798123888.0006804,
@@ -6200,7 +6205,8 @@
    "cost_rt": 0.00801821853128262,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": 0.0008076882202012747
   },
   {
    "t": 1798125390.0010784,
@@ -6215,7 +6221,8 @@
    "cost_rt": 0.008492576617766987,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r15m": 0.0021597590163622282
   },
   {
    "t": 1798125440.000316,
@@ -6230,7 +6237,8 @@
    "cost_rt": 0.008450623415281234,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "outcome": "mål"
+   "outcome": "mål",
+   "r15m": 0.005791462907663414
   },
   {
    "t": 1798125455.0005841,
@@ -6244,7 +6252,8 @@
    "target": 49642.46000000001,
    "cost_rt": 0.0087258745822918,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": 0.004127522134599992
   }
  ],
  "since": 1797769377.234414,
@@ -6253,13 +6262,13 @@
   "for lille mål efter gebyr": 349
  },
  "liqs": {
-  "Gate": 13477,
-  "Bybit": 11705,
-  "OKX": 7347,
-  "Binance": 10392
+  "Gate": 13482,
+  "Bybit": 11711,
+  "OKX": 7373,
+  "Binance": 10412
  },
  "halted": null,
- "updated": 1798126256.0602906,
+ "updated": 1798126557.639334,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
