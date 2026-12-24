@@ -7066,10 +7066,10 @@
   "Gate": 14401,
   "Bybit": 12487,
   "OKX": 8013,
-  "Binance": 11215
+  "Binance": 11216
  },
  "halted": null,
- "updated": 1798147623.9499068,
+ "updated": 1798147925.5963671,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
