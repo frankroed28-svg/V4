@@ -5721,7 +5721,8 @@
    "target": 1541.7600000000002,
    "cost_rt": 0.008026017613924604,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "mål"
   }
  ],
  "since": 1797769377.234414,
@@ -5730,13 +5731,13 @@
   "for lille mål efter gebyr": 318
  },
  "liqs": {
-  "Gate": 10957,
-  "Bybit": 9748,
-  "OKX": 6434,
-  "Binance": 8921
+  "Gate": 11070,
+  "Bybit": 9860,
+  "OKX": 6466,
+  "Binance": 8960
  },
  "halted": null,
- "updated": 1798091357.5589418,
+ "updated": 1798091658.9704504,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
