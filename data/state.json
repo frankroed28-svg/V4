@@ -7067,11 +7067,11 @@
  "liqs": {
   "Gate": 14401,
   "Bybit": 12487,
-  "OKX": 8014,
+  "OKX": 8017,
   "Binance": 11216
  },
  "halted": null,
- "updated": 1798148227.2801807,
+ "updated": 1798148529.036328,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
