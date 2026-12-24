@@ -5704,11 +5704,11 @@
  "liqs": {
   "Gate": 10710,
   "Bybit": 9576,
-  "OKX": 6288,
+  "OKX": 6289,
   "Binance": 8724
  },
  "halted": null,
- "updated": 1798076354.4014618,
+ "updated": 1798076655.6861107,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
