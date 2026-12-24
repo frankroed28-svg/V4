@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 24/12 15:20. Kører. Startet 20/12 13:22.
+Opdateret 24/12 15:25. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 24/12 15:20. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 964 |
-| Signaler | 336 |
+| Kaskader set | 966 |
+| Signaler | 337 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,8 +20,8 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 334 | -0.03% | 51% |
-| 1 time | 331 | -0.12% | 44% |
+| 15 min | 336 | -0.03% | 51% |
+| 1 time | 332 | -0.12% | 43% |
 | 4 timer | 324 | +0.10% | 51% |
 
 Ville have ramt: mål 169, stop 163, tid 3.
@@ -31,6 +31,7 @@ Ville have ramt: mål 169, stop 163, tid 3.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 24/12 15:23 | ETH | 0.51% | 1,568 | for lille mål efter gebyr |
 | 24/12 15:10 | ETH | 0.44% | 1,563 | for lille mål efter gebyr |
 | 24/12 15:10 | BTC | 0.49% | 48,444 | for lille mål efter gebyr |
 | 24/12 15:05 | BTC | 0.48% | 48,465 | for lille mål efter gebyr |
@@ -45,20 +46,19 @@ Ville have ramt: mål 169, stop 163, tid 3.
 | 24/12 12:02 | BTC | 0.58% | 48,093 | for lille mål efter gebyr |
 | 24/12 11:17 | BTC | 0.41% | 48,110 | for lille mål efter gebyr |
 | 24/12 11:17 | ETH | 0.68% | 1,564 | for lille mål efter gebyr |
-| 24/12 09:51 | BTC | 0.63% | 47,972 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 9807 |
-| Bybit | forbundet | 10540 |
-| Gate | forbundet | 12054 |
+| Binance | forbundet | 9815 |
+| Bybit | forbundet | 10541 |
+| Gate | forbundet | 12059 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 6944 |
+| OKX | forbundet | 6946 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 336 |
+| for lille mål efter gebyr | 337 |
