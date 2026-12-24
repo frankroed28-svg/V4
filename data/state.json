@@ -5721,8 +5721,8 @@
   "Binance": 8825
  },
  "halted": null,
- "updated": 1798088407.2570295,
- "running": true,
+ "updated": 1798088567.3867757,
+ "running": false,
  "feeds": {
   "OKX": "forbundet",
   "Binance": "forbundet",
