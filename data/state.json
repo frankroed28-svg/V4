@@ -6379,18 +6379,18 @@
  "liqs": {
   "Gate": 13737,
   "Bybit": 11896,
-  "OKX": 7609,
+  "OKX": 7610,
   "Binance": 10683
  },
  "halted": null,
- "updated": 1798130019.157591,
- "running": false,
+ "updated": 1798130125.5679095,
+ "running": true,
  "feeds": {
-  "Kraken": "forbundet",
-  "Binance": "forbundet",
   "OKX": "forbundet",
+  "Binance": "forbundet",
   "Bybit": "forbundet",
-  "Gate": "forbundet"
+  "Gate": "forbundet",
+  "Kraken": "forbundet"
  },
  "equity": 1000.0
 }
