@@ -6567,7 +6567,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "stop",
-   "r15m": -0.006396015024850432
+   "r15m": -0.006396015024850432,
+   "r1t": -0.014935537465201043
   },
   {
    "t": 1798135503.0007925,
@@ -6583,7 +6584,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "stop",
-   "r15m": -0.0029979065790946002
+   "r15m": -0.0029979065790946002,
+   "r1t": -0.015235629704204445
   },
   {
    "t": 1798135625.000452,
@@ -6785,7 +6787,8 @@
    "target": 1551.4119999999998,
    "cost_rt": 0.008266248461765652,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": 0.0016884048794900686
   },
   {
    "t": 1798138054.0006492,
@@ -6799,22 +6802,51 @@
    "target": 48754.95999999999,
    "cost_rt": 0.00836487811112697,
    "traded": "for lille mål efter gebyr",
+   "done": false,
+   "r15m": 0.0011977072461288873
+  },
+  {
+   "t": 1798139155.0007336,
+   "coin": "ETH",
+   "price": 1540.0149999999999,
+   "high": 1546.7649999999999,
+   "low": 1538.28,
+   "drop": 0.005485642615394,
+   "ofi": 0.357,
+   "stop": 1530.77988,
+   "target": 1545.1109999999999,
+   "cost_rt": 0.008006493443245676,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798139159.0009727,
+   "coin": "BTC",
+   "price": 48474.649999999994,
+   "high": 48686.600000000006,
+   "low": 48421.850000000006,
+   "drop": 0.005437841212982627,
+   "ofi": 0.356,
+   "stop": 48183.8518,
+   "target": 48633.549999999996,
+   "cost_rt": 0.008002062933925228,
+   "traded": "for lille mål efter gebyr",
    "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1026,
+ "cascades": 1028,
  "skips": {
-  "for lille mål efter gebyr": 381
+  "for lille mål efter gebyr": 383
  },
  "liqs": {
-  "Gate": 14185,
-  "Bybit": 12301,
-  "OKX": 7852,
-  "Binance": 11015
+  "Gate": 14198,
+  "Bybit": 12315,
+  "OKX": 7859,
+  "Binance": 11025
  },
  "halted": null,
- "updated": 1798138875.6914806,
+ "updated": 1798139177.3469553,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
