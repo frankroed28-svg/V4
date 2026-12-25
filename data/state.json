@@ -7480,7 +7480,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "outcome": "mål",
-   "r15m": 0.003641863900704312
+   "r15m": 0.003641863900704312,
+   "r1t": 0.007749289816385119
   }
  ],
  "since": 1797769377.234414,
@@ -7491,11 +7492,11 @@
  "liqs": {
   "Gate": 15531,
   "Bybit": 13496,
-  "OKX": 8612,
+  "OKX": 8615,
   "Binance": 12209
  },
  "halted": null,
- "updated": 1798190270.0607347,
+ "updated": 1798190571.5583017,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
