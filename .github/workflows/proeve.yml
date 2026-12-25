@@ -1,0 +1,39 @@
+name: Prøven (daglig papirhandel)
+
+# Regner taktikkernes papirkonti frem til seneste lukkepris og lægger tallene på grenen gh-pages.
+# Rører ikke V4-botten, dens data eller grenen main. Flere tidspunkter, fordi dagens fil kan komme sent.
+on:
+  schedule:
+    - cron: "41 3,8,14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: proeve
+  cancel-in-progress: false
+
+jobs:
+  papir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/checkout@v4
+        with: {ref: gh-pages, path: side}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install -q numpy
+      - run: python proeve/tjek.py
+      - run: python proeve/daglig.py side
+      - working-directory: side
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proeve.json priser.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Prøven: papirhandel opdateret"
+          git pull --rebase origin gh-pages
+          git push origin HEAD:gh-pages

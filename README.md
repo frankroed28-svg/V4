@@ -62,3 +62,12 @@ Alle likvidationer og priser pr. sekund gemmes i `data/raw/`, så dagene kan gen
 - `model.py`: signal, stop/mål, papirhandel i ordrebogen og risikoregler. Ingen netværk, alt kan testes.
 - `bot.py`: datakilder, løkken, konto og STATUS.md.
 - `test_bot.py`: tests. Køres før hver kørsel.
+
+## Prøven
+
+Siden "Prøven" på dashboardet er adskilt fra V4-botten. Den tester langsomme taktikker på BTC og ETH, kun på papir.
+
+- `proeve/regler.py`: taktikkerne og papirkontoen. `proeve/eksamen.py`: de otte krav og selve prøven, resultatet ligger i `eksamen.json`.
+- `proeve/daglig.py`: fører papirkontiene frem hver dag via "Prøven (daglig papirhandel)" og skriver `proeve.json` på grenen `gh-pages`.
+- `python proeve/tjek.py` tjekker koden. Ændres en regel, efter at eksamen er set, er eksamen brugt, og kun nye papirhandler tæller.
+- Dashboardets kode ligger i `index.html` på grenen `gh-pages`.
