@@ -8327,22 +8327,23 @@
    "target": 49442.02,
    "cost_rt": 0.008002027819657857,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0007077090606025793
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1207,
+ "cascades": 1211,
  "skips": {
   "for lille mål efter gebyr": 463
  },
  "liqs": {
   "Gate": 17244,
-  "Bybit": 14892,
+  "Bybit": 14894,
   "OKX": 9186,
-  "Binance": 13326
+  "Binance": 13329
  },
  "halted": null,
- "updated": 1798230843.632589,
+ "updated": 1798231145.379712,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
