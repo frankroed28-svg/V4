@@ -8322,11 +8322,11 @@
  "liqs": {
   "Gate": 17240,
   "Bybit": 14874,
-  "OKX": 9177,
-  "Binance": 13294
+  "OKX": 9178,
+  "Binance": 13298
  },
  "halted": null,
- "updated": 1798227222.239319,
+ "updated": 1798227523.9882016,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
