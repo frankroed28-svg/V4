@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 26/12 11:03. Kører. Startet 20/12 13:22.
+Opdateret 26/12 11:08. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 26/12 11:03. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 1299 |
-| Signaler | 498 |
+| Kaskader set | 1306 |
+| Signaler | 501 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,7 +20,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 494 | -0.02% | 51% |
+| 15 min | 496 | -0.02% | 51% |
 | 1 time | 494 | -0.07% | 48% |
 | 4 timer | 494 | +0.04% | 52% |
 
@@ -31,6 +31,9 @@ Ville have ramt: mål 253, stop 233, tid 8.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 26/12 11:07 | BTC | 0.46% | 48,729 | for lille mål efter gebyr |
+| 26/12 11:07 | ETH | 0.44% | 1,558 | for lille mål efter gebyr |
+| 26/12 11:05 | ETH | 0.41% | 1,558 | for lille mål efter gebyr |
 | 26/12 11:01 | BTC | 0.46% | 48,800 | for lille mål efter gebyr |
 | 26/12 10:58 | ETH | 0.47% | 1,559 | for lille mål efter gebyr |
 | 26/12 10:50 | BTC | 0.64% | 48,825 | for lille mål efter gebyr |
@@ -43,22 +46,19 @@ Ville have ramt: mål 253, stop 233, tid 8.
 | 26/12 05:08 | ETH | 0.92% | 1,558 | for lille mål efter gebyr |
 | 26/12 05:08 | BTC | 1.08% | 48,816 | for lille mål efter gebyr |
 | 26/12 05:02 | BTC | 1.20% | 48,928 | for lille mål efter gebyr |
-| 26/12 05:02 | ETH | 1.16% | 1,557 | for lille mål efter gebyr |
-| 26/12 04:57 | BTC | 1.34% | 48,904 | for lille mål efter gebyr |
-| 26/12 04:56 | ETH | 1.14% | 1,560 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 14203 |
-| Bybit | forbundet | 15951 |
-| Gate | forbundet | 18444 |
+| Binance | forbundet | 14226 |
+| Bybit | forbundet | 15984 |
+| Gate | forbundet | 18477 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 9697 |
+| OKX | forbundet | 9720 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 498 |
+| for lille mål efter gebyr | 501 |

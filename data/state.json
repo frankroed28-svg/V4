@@ -8907,7 +8907,8 @@
    "target": 1566.459,
    "cost_rt": 0.008006411386622636,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0007373094616038856
   },
   {
    "t": 1798278620.0014384,
@@ -8921,7 +8922,8 @@
    "target": 49012.4,
    "cost_rt": 0.008002048149957317,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0007311895347729136
   },
   {
    "t": 1798279102.001167,
@@ -8950,21 +8952,63 @@
    "cost_rt": 0.008002049186626569,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1798279502.000517,
+   "coin": "ETH",
+   "price": 1558.23,
+   "high": 1562.995,
+   "low": 1556.6550000000002,
+   "drop": 0.004056314959420658,
+   "ofi": 0.651,
+   "stop": 1548.98002,
+   "target": 1562.1339999999998,
+   "cost_rt": 0.008128350756948472,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798279621.0011804,
+   "coin": "ETH",
+   "price": 1558.1750000000002,
+   "high": 1561.565,
+   "low": 1554.72,
+   "drop": 0.004383423040347361,
+   "ofi": 0.266,
+   "stop": 1548.83092,
+   "target": 1562.287,
+   "cost_rt": 0.008006417764371776,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798279632.0009456,
+   "coin": "BTC",
+   "price": 48729.149999999994,
+   "high": 48862.149999999994,
+   "low": 48639.05,
+   "drop": 0.004565906330359824,
+   "ofi": 0.265,
+   "stop": 48436.824799999995,
+   "target": 48863.05999999999,
+   "cost_rt": 0.00800205215974419,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1299,
+ "cascades": 1306,
  "skips": {
-  "for lille mål efter gebyr": 498
+  "for lille mål efter gebyr": 501
  },
  "liqs": {
-  "Gate": 18444,
-  "Bybit": 15951,
-  "OKX": 9697,
-  "Binance": 14203
+  "Gate": 18477,
+  "Bybit": 15984,
+  "OKX": 9720,
+  "Binance": 14226
  },
  "halted": null,
- "updated": 1798279436.6054544,
+ "updated": 1798279738.0049264,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
