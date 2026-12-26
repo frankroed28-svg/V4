@@ -9034,8 +9034,8 @@
   "Binance": 14473
  },
  "halted": null,
- "updated": 1798295711.654461,
- "running": true,
+ "updated": 1798295864.8144252,
+ "running": false,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
