@@ -8628,11 +8628,11 @@
   "Gate": 17823,
   "Bybit": 15446,
   "OKX": 9451,
-  "Binance": 13828
+  "Binance": 13829
  },
  "halted": null,
- "updated": 1798254265.5891902,
- "running": true,
+ "updated": 1798254415.5080051,
+ "running": false,
  "feeds": {
   "Kraken": "forbundet",
   "Binance": "forbundet",
