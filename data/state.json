@@ -8517,11 +8517,11 @@
  "liqs": {
   "Gate": 17673,
   "Bybit": 15330,
-  "OKX": 9384,
-  "Binance": 13730
+  "OKX": 9386,
+  "Binance": 13732
  },
  "halted": null,
- "updated": 1798251853.5377433,
+ "updated": 1798252154.9548063,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
