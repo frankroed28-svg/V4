@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 26/12 05:23. Kører. Startet 20/12 13:22.
+Opdateret 26/12 05:28. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 26/12 05:23. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 1271 |
-| Signaler | 492 |
+| Signaler | 494 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,7 +20,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 487 | -0.02% | 51% |
+| 15 min | 489 | -0.02% | 51% |
 | 1 time | 482 | -0.07% | 47% |
 | 4 timer | 472 | +0.05% | 52% |
 
@@ -31,6 +31,8 @@ Ville have ramt: mål 246, stop 233, tid 4.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 26/12 05:23 | BTC | 0.46% | 48,769 | for lille mål efter gebyr |
+| 26/12 05:23 | ETH | 0.50% | 1,554 | for lille mål efter gebyr |
 | 26/12 05:21 | ETH | 0.42% | 1,555 | for lille mål efter gebyr |
 | 26/12 05:19 | ETH | 0.41% | 1,557 | for lille mål efter gebyr |
 | 26/12 05:19 | BTC | 0.47% | 48,813 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: mål 246, stop 233, tid 4.
 | 26/12 04:11 | ETH | 0.41% | 1,568 | for lille mål efter gebyr |
 | 26/12 04:11 | BTC | 0.56% | 49,319 | for lille mål efter gebyr |
 | 26/12 03:57 | ETH | 1.14% | 1,570 | for lille mål efter gebyr |
-| 26/12 03:54 | ETH | 1.34% | 1,572 | for lille mål efter gebyr |
-| 26/12 03:54 | BTC | 1.25% | 49,500 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 13992 |
-| Bybit | forbundet | 15789 |
-| Gate | forbundet | 18227 |
+| Binance | forbundet | 13994 |
+| Bybit | forbundet | 15790 |
+| Gate | forbundet | 18230 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 9545 |
+| OKX | forbundet | 9546 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 492 |
+| for lille mål efter gebyr | 494 |
