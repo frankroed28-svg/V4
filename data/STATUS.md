@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 26/12 04:43. Kører. Startet 20/12 13:22.
+Opdateret 26/12 04:48. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
 | 15 min | 482 | -0.02% | 52% |
-| 1 time | 474 | -0.07% | 48% |
+| 1 time | 475 | -0.07% | 48% |
 | 4 timer | 471 | +0.06% | 52% |
 
 Ville have ramt: mål 246, stop 229, tid 4.
