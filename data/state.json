@@ -8574,7 +8574,8 @@
    "cost_rt": 0.008002012337642054,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": -0.0031311973710819174
+   "r15m": -0.0031311973710819174,
+   "outcome": "stop"
   },
   {
    "t": 1798253653.0019426,
@@ -8588,7 +8589,8 @@
    "target": 49877.380000000005,
    "cost_rt": 0.00804040404040404,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.001542424242424345
   },
   {
    "t": 1798253657.0005794,
@@ -8602,7 +8604,8 @@
    "target": 1585.143,
    "cost_rt": 0.00827987863444659,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": -0.0015615955626514522
   },
   {
    "t": 1798253865.001292,
@@ -8616,22 +8619,51 @@
    "target": 1580.965,
    "cost_rt": 0.008191090105354315,
    "traded": "for lille mål efter gebyr",
+   "done": false,
+   "r15m": -0.0013726639234621363
+  },
+  {
+   "t": 1798254702.0010946,
+   "coin": "BTC",
+   "price": 49319.45,
+   "high": 49533.05,
+   "low": 49255.399999999994,
+   "drop": 0.005605348348224241,
+   "ofi": 0.816,
+   "stop": 49023.583,
+   "target": 49486.090000000004,
+   "cost_rt": 0.008002027597631332,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798254707.0008266,
+   "coin": "ETH",
+   "price": 1568.075,
+   "high": 1572.025,
+   "low": 1565.575,
+   "drop": 0.004102988184030181,
+   "ofi": 0.408,
+   "stop": 1558.8007400000001,
+   "target": 1572.0800000000002,
+   "cost_rt": 0.00817218564163065,
+   "traded": "for lille mål efter gebyr",
    "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1248,
+ "cascades": 1257,
  "skips": {
-  "for lille mål efter gebyr": 480
+  "for lille mål efter gebyr": 482
  },
  "liqs": {
-  "Gate": 17823,
-  "Bybit": 15446,
-  "OKX": 9451,
-  "Binance": 13829
+  "Gate": 17866,
+  "Bybit": 15486,
+  "OKX": 9479,
+  "Binance": 13862
  },
  "halted": null,
- "updated": 1798254490.5022407,
+ "updated": 1798254791.8683116,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
