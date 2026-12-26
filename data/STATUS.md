@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 26/12 23:20. Kører. Startet 20/12 13:22.
+Opdateret 26/12 23:25. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 26/12 23:20. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 1368 |
-| Signaler | 509 |
+| Signaler | 511 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -21,7 +21,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
 | 15 min | 509 | -0.02% | 52% |
-| 1 time | 505 | -0.06% | 49% |
+| 1 time | 506 | -0.06% | 49% |
 | 4 timer | 502 | +0.05% | 53% |
 
 Ville have ramt: mål 266, stop 235, tid 8.
@@ -31,6 +31,8 @@ Ville have ramt: mål 266, stop 235, tid 8.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 26/12 23:20 | BTC | 0.53% | 49,170 | for lille mål efter gebyr |
+| 26/12 23:20 | ETH | 0.58% | 1,572 | for lille mål efter gebyr |
 | 26/12 22:33 | BTC | 0.57% | 49,143 | for lille mål efter gebyr |
 | 26/12 22:31 | ETH | 0.60% | 1,569 | for lille mål efter gebyr |
 | 26/12 22:29 | ETH | 0.56% | 1,569 | for lille mål efter gebyr |
@@ -44,8 +46,6 @@ Ville have ramt: mål 266, stop 235, tid 8.
 | 26/12 11:05 | ETH | 0.41% | 1,558 | for lille mål efter gebyr |
 | 26/12 11:01 | BTC | 0.46% | 48,800 | for lille mål efter gebyr |
 | 26/12 10:58 | ETH | 0.47% | 1,559 | for lille mål efter gebyr |
-| 26/12 10:50 | BTC | 0.64% | 48,825 | for lille mål efter gebyr |
-| 26/12 10:50 | ETH | 0.71% | 1,560 | for lille mål efter gebyr |
 
 ## Datakilder
 
@@ -61,4 +61,4 @@ Ville have ramt: mål 266, stop 235, tid 8.
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 509 |
+| for lille mål efter gebyr | 511 |
