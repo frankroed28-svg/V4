@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 28/12 00:07. Kører. Startet 20/12 13:22.
+Opdateret 28/12 00:12. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 28/12 00:07. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 1516 |
-| Signaler | 555 |
+| Kaskader set | 1518 |
+| Signaler | 558 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -24,13 +24,16 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | 1 time | 546 | -0.04% | 50% |
 | 4 timer | 533 | +0.07% | 54% |
 
-Ville have ramt: mål 290, stop 249, tid 8.
+Ville have ramt: mål 290, stop 255, tid 8.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 28/12 00:12 | BTC | 1.13% | 49,133 | for lille mål efter gebyr |
+| 28/12 00:09 | BTC | 0.89% | 49,271 | for lille mål efter gebyr |
+| 28/12 00:09 | ETH | 0.82% | 1,577 | for lille mål efter gebyr |
 | 27/12 23:38 | ETH | 0.94% | 1,578 | for lille mål efter gebyr |
 | 27/12 23:38 | BTC | 0.91% | 49,400 | for lille mål efter gebyr |
 | 27/12 23:36 | ETH | 1.09% | 1,579 | for lille mål efter gebyr |
@@ -43,22 +46,19 @@ Ville have ramt: mål 290, stop 249, tid 8.
 | 27/12 22:39 | ETH | 0.49% | 1,582 | for lille mål efter gebyr |
 | 27/12 22:38 | BTC | 0.48% | 49,501 | for lille mål efter gebyr |
 | 27/12 22:26 | BTC | 0.81% | 49,494 | for lille mål efter gebyr |
-| 27/12 22:26 | ETH | 0.71% | 1,583 | for lille mål efter gebyr |
-| 27/12 22:23 | ETH | 0.67% | 1,583 | for lille mål efter gebyr |
-| 27/12 22:08 | ETH | 0.72% | 1,587 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 16281 |
-| Bybit | forbundet | 18270 |
-| Gate | forbundet | 20935 |
+| Binance | forbundet | 16307 |
+| Bybit | forbundet | 18411 |
+| Gate | forbundet | 21038 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 10596 |
+| OKX | forbundet | 10608 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 555 |
+| for lille mål efter gebyr | 558 |
