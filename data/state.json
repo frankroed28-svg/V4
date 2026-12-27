@@ -9679,7 +9679,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.0012810959906923713,
-   "r1t": -0.002001084004299769
+   "r1t": -0.002001084004299769,
+   "outcome": "stop"
   },
   {
    "t": 1798405043.0004544,
@@ -9695,7 +9696,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.0005255638009278307,
-   "r1t": -0.0026152306501256994
+   "r1t": -0.0026152306501256994,
+   "outcome": "stop"
   },
   {
    "t": 1798405120.001242,
@@ -9711,7 +9713,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.0015731731727703924,
-   "r1t": -0.0015329385647711025
+   "r1t": -0.0015329385647711025,
+   "outcome": "stop"
   },
   {
    "t": 1798405710.0008738,
@@ -9727,7 +9730,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": -0.0026993401263053496,
-   "r1t": 0.001726065798383969
+   "r1t": 0.001726065798383969,
+   "outcome": "stop"
   },
   {
    "t": 1798406612.000911,
@@ -9867,21 +9871,63 @@
    "cost_rt": 0.008006309526438488,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1798410846.0010679,
+   "coin": "ETH",
+   "price": 1581.125,
+   "high": 1593.995,
+   "low": 1579.2,
+   "drop": 0.009281710419417782,
+   "ofi": 0.453,
+   "stop": 1571.6432200000002,
+   "target": 1590.007,
+   "cost_rt": 0.008006324610641295,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798410940.0014331,
+   "coin": "BTC",
+   "price": 49460.05,
+   "high": 49879.95,
+   "low": 49353.8,
+   "drop": 0.010548326532003225,
+   "ofi": 0.443,
+   "stop": 49165.9238,
+   "target": 49778.38999999999,
+   "cost_rt": 0.008107157190500123,
+   "traded": "for lille mål efter gebyr",
+   "done": false
+  },
+  {
+   "t": 1798410979.0006878,
+   "coin": "ETH",
+   "price": 1579.275,
+   "high": 1593.8449999999998,
+   "low": 1576.45,
+   "drop": 0.010913859252311081,
+   "ofi": 0.322,
+   "stop": 1569.80432,
+   "target": 1589.7169999999999,
+   "cost_rt": 0.008006332019439294,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1505,
+ "cascades": 1508,
  "skips": {
-  "for lille mål efter gebyr": 550
+  "for lille mål efter gebyr": 553
  },
  "liqs": {
-  "Gate": 20878,
-  "Bybit": 18192,
-  "OKX": 10575,
-  "Binance": 16197
+  "Gate": 20910,
+  "Bybit": 18255,
+  "OKX": 10592,
+  "Binance": 16232
  },
  "halted": null,
- "updated": 1798410760.2279775,
+ "updated": 1798411061.6184127,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
