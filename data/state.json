@@ -9367,21 +9367,35 @@
    "cost_rt": 0.008038161307848304,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1798374620.0012884,
+   "coin": "ETH",
+   "price": 1591.565,
+   "high": 1598.835,
+   "low": 1589.795,
+   "drop": 0.0056541169038706075,
+   "ofi": 0.359,
+   "stop": 1582.1199800000002,
+   "target": 1597.094,
+   "cost_rt": 0.008131945600713786,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1448,
+ "cascades": 1449,
  "skips": {
-  "for lille mål efter gebyr": 521
+  "for lille mål efter gebyr": 522
  },
  "liqs": {
-  "Gate": 19759,
-  "Bybit": 17157,
-  "OKX": 10226,
-  "Binance": 15420
+  "Gate": 19766,
+  "Bybit": 17173,
+  "OKX": 10233,
+  "Binance": 15431
  },
  "halted": null,
- "updated": 1798374416.3708415,
+ "updated": 1798374717.8077786,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
