@@ -9293,18 +9293,18 @@
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1413,
+ "cascades": 1414,
  "skips": {
   "for lille mål efter gebyr": 516
  },
  "liqs": {
-  "Gate": 19244,
-  "Bybit": 16736,
-  "OKX": 10106,
-  "Binance": 15118
+  "Gate": 19302,
+  "Bybit": 16767,
+  "OKX": 10116,
+  "Binance": 15131
  },
  "halted": null,
- "updated": 1798356995.004983,
+ "updated": 1798357296.232528,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
