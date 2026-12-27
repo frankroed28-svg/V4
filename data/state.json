@@ -9300,10 +9300,10 @@
   "Gate": 19095,
   "Bybit": 16620,
   "OKX": 10037,
-  "Binance": 14982
+  "Binance": 14985
  },
  "halted": null,
- "updated": 1798342529.866094,
+ "updated": 1798342831.294004,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
