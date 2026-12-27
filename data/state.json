@@ -9297,8 +9297,8 @@
   "Binance": 14925
  },
  "halted": null,
- "updated": 1798337183.5533152,
- "running": true,
+ "updated": 1798337327.6380777,
+ "running": false,
  "feeds": {
   "Kraken": "forbundet",
   "Binance": "forbundet",
