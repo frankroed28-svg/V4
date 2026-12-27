@@ -9272,10 +9272,10 @@
   "Gate": 19024,
   "Bybit": 16578,
   "OKX": 9996,
-  "Binance": 14842
+  "Binance": 14844
  },
  "halted": null,
- "updated": 1798329646.3114886,
+ "updated": 1798329947.8624525,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
