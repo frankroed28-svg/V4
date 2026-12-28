@@ -10351,7 +10351,8 @@
    "cost_rt": 0.008006409455228347,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": -0.0019644980274902135
+   "r15m": -0.0019644980274902135,
+   "r1t": 0.00026919711959050296
   },
   {
    "t": 1798426077.0008843,
@@ -10423,10 +10424,10 @@
   "Gate": 21482,
   "Bybit": 18911,
   "OKX": 10912,
-  "Binance": 16813
+  "Binance": 16817
  },
  "halted": null,
- "updated": 1798428482.485676,
+ "updated": 1798428784.500386,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
