@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 28/12 17:25. Kører. Startet 20/12 13:22.
+Opdateret 28/12 17:30. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 28/12 17:25. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 1716 |
-| Signaler | 617 |
+| Kaskader set | 1719 |
+| Signaler | 619 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -24,13 +24,15 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | 1 time | 609 | -0.05% | 49% |
 | 4 timer | 600 | -0.03% | 50% |
 
-Ville have ramt: mål 315, stop 286, tid 10.
+Ville have ramt: mål 315, stop 287, tid 10.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 28/12 17:28 | ETH | 0.53% | 1,533 | for lille mål efter gebyr |
+| 28/12 17:27 | ETH | 0.52% | 1,533 | for lille mål efter gebyr |
 | 28/12 17:23 | BTC | 0.56% | 48,316 | for lille mål efter gebyr |
 | 28/12 17:21 | ETH | 0.51% | 1,535 | for lille mål efter gebyr |
 | 28/12 17:07 | BTC | 0.47% | 48,473 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: mål 315, stop 286, tid 10.
 | 28/12 15:38 | BTC | 0.62% | 48,330 | for lille mål efter gebyr |
 | 28/12 15:37 | ETH | 0.65% | 1,535 | for lille mål efter gebyr |
 | 28/12 15:23 | BTC | 0.55% | 48,422 | for lille mål efter gebyr |
-| 28/12 15:22 | ETH | 0.61% | 1,536 | for lille mål efter gebyr |
-| 28/12 15:19 | BTC | 0.41% | 48,472 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 18274 |
-| Bybit | forbundet | 20405 |
-| Gate | forbundet | 23252 |
+| Binance | forbundet | 18296 |
+| Bybit | forbundet | 20424 |
+| Gate | forbundet | 23264 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 11736 |
+| OKX | forbundet | 11744 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 617 |
+| for lille mål efter gebyr | 619 |
