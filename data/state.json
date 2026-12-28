@@ -11161,13 +11161,13 @@
   "Binance": 18572
  },
  "halted": null,
- "updated": 1798482492.2190824,
- "running": false,
+ "updated": 1798482585.781872,
+ "running": true,
  "feeds": {
   "Binance": "forbundet",
   "Bybit": "forbundet",
-  "OKX": "forbundet",
   "Gate": "forbundet",
+  "OKX": "forbundet",
   "Kraken": "forbundet"
  },
  "equity": 1000.0
