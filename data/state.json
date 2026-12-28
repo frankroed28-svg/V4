@@ -10830,21 +10830,35 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 9.73258111292008e-05
+  },
+  {
+   "t": 1798467566.0013585,
+   "coin": "BTC",
+   "price": 48471.75,
+   "high": 48620.25,
+   "low": 48421.850000000006,
+   "drop": 0.004080604274967615,
+   "ofi": 0.273,
+   "stop": 48180.9692,
+   "target": 48590.84,
+   "cost_rt": 0.008002063057347956,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1686,
+ "cascades": 1689,
  "skips": {
-  "for lille mål efter gebyr": 602
+  "for lille mål efter gebyr": 603
  },
  "liqs": {
-  "Gate": 23022,
-  "Bybit": 20207,
-  "OKX": 11524,
-  "Binance": 17953
+  "Gate": 23037,
+  "Bybit": 20216,
+  "OKX": 11535,
+  "Binance": 17979
  },
  "halted": null,
- "updated": 1798467269.719196,
+ "updated": 1798467571.2316449,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
