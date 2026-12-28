@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 28/12 17:20. Kører. Startet 20/12 13:22.
+Opdateret 28/12 17:25. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 28/12 17:20. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 1716 |
-| Signaler | 615 |
+| Signaler | 617 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,7 +20,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 614 | -0.02% | 52% |
+| 15 min | 615 | -0.02% | 52% |
 | 1 time | 609 | -0.05% | 49% |
 | 4 timer | 600 | -0.03% | 50% |
 
@@ -31,6 +31,8 @@ Ville have ramt: mål 315, stop 286, tid 10.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 28/12 17:23 | BTC | 0.56% | 48,316 | for lille mål efter gebyr |
+| 28/12 17:21 | ETH | 0.51% | 1,535 | for lille mål efter gebyr |
 | 28/12 17:07 | BTC | 0.47% | 48,473 | for lille mål efter gebyr |
 | 28/12 17:01 | BTC | 0.51% | 48,498 | for lille mål efter gebyr |
 | 28/12 16:50 | BTC | 0.53% | 48,608 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: mål 315, stop 286, tid 10.
 | 28/12 15:23 | BTC | 0.55% | 48,422 | for lille mål efter gebyr |
 | 28/12 15:22 | ETH | 0.61% | 1,536 | for lille mål efter gebyr |
 | 28/12 15:19 | BTC | 0.41% | 48,472 | for lille mål efter gebyr |
-| 28/12 14:51 | ETH | 0.76% | 1,541 | for lille mål efter gebyr |
-| 28/12 14:50 | BTC | 0.75% | 48,558 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 18257 |
-| Bybit | forbundet | 20395 |
-| Gate | forbundet | 23241 |
+| Binance | forbundet | 18274 |
+| Bybit | forbundet | 20405 |
+| Gate | forbundet | 23252 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 11724 |
+| OKX | forbundet | 11736 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 615 |
+| for lille mål efter gebyr | 617 |
