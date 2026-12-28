@@ -10419,7 +10419,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": -7.378085162368375e-05,
-   "outcome": "mål"
+   "outcome": "mål",
+   "r1t": 0.002960857654282112
   }
  ],
  "since": 1797769377.234414,
@@ -10434,7 +10435,7 @@
   "Binance": 16834
  },
  "halted": null,
- "updated": 1798429991.3749623,
+ "updated": 1798430293.2133543,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
