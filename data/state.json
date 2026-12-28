@@ -10763,10 +10763,10 @@
   "Gate": 22682,
   "Bybit": 19858,
   "OKX": 11354,
-  "Binance": 17626
+  "Binance": 17628
  },
  "halted": null,
- "updated": 1798453430.5701573,
+ "updated": 1798453731.896462,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
