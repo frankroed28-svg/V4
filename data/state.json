@@ -11331,7 +11331,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.0001843358981448162,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r1t": -0.0038964795021659837
   },
   {
    "t": 1798507626.0012262,
@@ -11347,7 +11348,8 @@
    "traded": "for lille mål efter gebyr",
    "done": false,
    "r15m": 0.0005818743090240108,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r1t": -0.0037525788771458624
   },
   {
    "t": 1798509800.001371,
@@ -11377,7 +11379,8 @@
    "cost_rt": 0.008006371192018165,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": -0.0014813021442247054
+   "r15m": -0.0014813021442247054,
+   "outcome": "mål"
   },
   {
    "t": 1798510259.001226,
@@ -11391,7 +11394,9 @@
    "target": 1571.885,
    "cost_rt": 0.008006385879543148,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": 0.0004086962907619007,
+   "outcome": "mål"
   },
   {
    "t": 1798510267.002319,
@@ -11405,7 +11410,9 @@
    "target": 48919.02000000001,
    "cost_rt": 0.008002052913854722,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "r15m": 0.0012132720880702053,
+   "outcome": "mål"
   },
   {
    "t": 1798510451.0010755,
@@ -11419,7 +11426,9 @@
    "target": 1570.761,
    "cost_rt": 0.008076694468411541,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "mål",
+   "r15m": 0.00463681973604313
   },
   {
    "t": 1798510523.00123,
@@ -11433,7 +11442,9 @@
    "target": 48908.259999999995,
    "cost_rt": 0.008002053111953086,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "mål",
+   "r15m": 0.0054448528996613454
   }
  ],
  "since": 1797769377.234414,
@@ -11442,13 +11453,13 @@
   "for lille mål efter gebyr": 637
  },
  "liqs": {
-  "Gate": 23970,
-  "Bybit": 21169,
-  "OKX": 12235,
-  "Binance": 19115
+  "Gate": 23983,
+  "Bybit": 21179,
+  "OKX": 12253,
+  "Binance": 19145
  },
  "halted": null,
- "updated": 1798511152.7954476,
+ "updated": 1798511454.5574987,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
