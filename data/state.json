@@ -11517,10 +11517,11 @@
    "target": 1581.551,
    "cost_rt": 0.00800634733237488,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": -0.0017010850764697105,
    "r1t": -0.0037385787688081207,
-   "outcome": "stop"
+   "outcome": "stop",
+   "r4t": -0.011018969002802415
   },
   {
    "t": 1798529567.001076,
@@ -11755,7 +11756,7 @@
   "Binance": 19665
  },
  "halted": null,
- "updated": 1798537901.8223436,
+ "updated": 1798538203.151743,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
