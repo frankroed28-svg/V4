@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 29/12 16:22. Kører. Startet 20/12 13:22.
+Opdateret 29/12 16:27. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 29/12 16:22. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 2021 |
-| Signaler | 666 |
+| Signaler | 668 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -20,7 +20,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
-| 15 min | 663 | -0.01% | 53% |
+| 15 min | 664 | -0.01% | 53% |
 | 1 time | 661 | -0.03% | 52% |
 | 4 timer | 658 | -0.01% | 51% |
 
@@ -31,6 +31,8 @@ Ville have ramt: mål 353, stop 303, tid 10.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 29/12 16:23 | ETH | 1.07% | 1,539 | for lille mål efter gebyr |
+| 29/12 16:23 | BTC | 0.92% | 48,017 | for lille mål efter gebyr |
 | 29/12 16:12 | BTC | 0.58% | 48,192 | for lille mål efter gebyr |
 | 29/12 16:12 | ETH | 0.69% | 1,543 | for lille mål efter gebyr |
 | 29/12 16:08 | ETH | 0.70% | 1,544 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: mål 353, stop 303, tid 10.
 | 29/12 11:50 | BTC | 0.58% | 48,249 | for lille mål efter gebyr |
 | 29/12 11:47 | ETH | 0.67% | 1,551 | for lille mål efter gebyr |
 | 29/12 11:47 | BTC | 0.65% | 48,302 | for lille mål efter gebyr |
-| 29/12 09:59 | BTC | 0.43% | 48,636 | for lille mål efter gebyr |
-| 29/12 09:10 | BTC | 0.71% | 48,310 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 20487 |
-| Bybit | forbundet | 22232 |
-| Gate | forbundet | 25010 |
+| Binance | forbundet | 20503 |
+| Bybit | forbundet | 22236 |
+| Gate | forbundet | 25019 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 12948 |
+| OKX | forbundet | 12954 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 666 |
+| for lille mål efter gebyr | 668 |
