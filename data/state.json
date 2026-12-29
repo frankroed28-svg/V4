@@ -11589,10 +11589,11 @@
    "target": 48814.32,
    "cost_rt": 0.008002057132747774,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": -0.003709010344292052,
    "outcome": "stop",
-   "r1t": 0.003581468113927899
+   "r1t": 0.003581468113927899,
+   "r4t": -0.005665343587454519
   },
   {
    "t": 1798530341.0002527,
@@ -11606,10 +11607,11 @@
    "target": 1565.744,
    "cost_rt": 0.008006414018478781,
    "traded": "for lille mål efter gebyr",
-   "done": false,
+   "done": true,
    "r15m": -0.0039093442628208575,
    "outcome": "stop",
-   "r1t": 0.002873480278496654
+   "r1t": 0.002873480278496654,
+   "r4t": -0.005509641873278293
   },
   {
    "t": 1798531088.0010347,
@@ -11824,25 +11826,25 @@
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1958,
+ "cascades": 1959,
  "skips": {
   "for lille mål efter gebyr": 658
  },
  "liqs": {
   "Gate": 24527,
-  "Bybit": 21620,
+  "Bybit": 21623,
   "OKX": 12799,
-  "Binance": 19886
+  "Binance": 19888
  },
  "halted": null,
- "updated": 1798544689.2441027,
- "running": false,
+ "updated": 1798544781.4583654,
+ "running": true,
  "feeds": {
-  "OKX": "forbundet",
   "Binance": "forbundet",
+  "Kraken": "forbundet",
   "Bybit": "forbundet",
-  "Gate": "forbundet",
-  "Kraken": "forbundet"
+  "OKX": "forbundet",
+  "Gate": "forbundet"
  },
  "equity": 1000.0
 }
