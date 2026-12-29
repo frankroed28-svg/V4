@@ -11484,12 +11484,12 @@
  },
  "liqs": {
   "Gate": 24062,
-  "Bybit": 21242,
-  "OKX": 12359,
-  "Binance": 19268
+  "Bybit": 21243,
+  "OKX": 12360,
+  "Binance": 19269
  },
  "halted": null,
- "updated": 1798519593.2777627,
+ "updated": 1798519894.5791242,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
