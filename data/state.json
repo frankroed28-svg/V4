@@ -11522,18 +11522,18 @@
   }
  ],
  "since": 1797769377.234414,
- "cascades": 1857,
+ "cascades": 1861,
  "skips": {
   "for lille mål efter gebyr": 640
  },
  "liqs": {
-  "Gate": 24121,
-  "Bybit": 21272,
-  "OKX": 12425,
-  "Binance": 19392
+  "Gate": 24139,
+  "Bybit": 21286,
+  "OKX": 12438,
+  "Binance": 19408
  },
  "halted": null,
- "updated": 1798527655.2817569,
+ "updated": 1798527956.5666518,
  "running": true,
  "feeds": {
   "OKX": "forbundet",
