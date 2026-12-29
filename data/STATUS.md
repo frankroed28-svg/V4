@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 29/12 09:06. Kører. Startet 20/12 13:22.
+Opdateret 29/12 09:11. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -9,8 +9,8 @@ Opdateret 29/12 09:06. Kører. Startet 20/12 13:22.
 | Lukkede handler | 0 (0 vundet) |
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
-| Kaskader set | 1872 |
-| Signaler | 648 |
+| Kaskader set | 1875 |
+| Signaler | 652 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -24,13 +24,17 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | 1 time | 640 | -0.04% | 51% |
 | 4 timer | 638 | +0.00% | 52% |
 
-Ville have ramt: mål 340, stop 293, tid 10.
+Ville have ramt: mål 340, stop 297, tid 10.
 
 
 ## Seneste signaler
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 29/12 09:10 | BTC | 0.71% | 48,310 | for lille mål efter gebyr |
+| 29/12 09:08 | BTC | 0.80% | 48,319 | for lille mål efter gebyr |
+| 29/12 09:08 | ETH | 1.04% | 1,546 | for lille mål efter gebyr |
+| 29/12 09:06 | ETH | 0.64% | 1,552 | for lille mål efter gebyr |
 | 29/12 09:02 | ETH | 0.62% | 1,553 | for lille mål efter gebyr |
 | 29/12 09:01 | BTC | 0.71% | 48,457 | for lille mål efter gebyr |
 | 29/12 08:58 | ETH | 0.66% | 1,555 | for lille mål efter gebyr |
@@ -42,23 +46,19 @@ Ville have ramt: mål 340, stop 293, tid 10.
 | 29/12 06:56 | ETH | 0.64% | 1,575 | for lille mål efter gebyr |
 | 29/12 06:05 | ETH | 0.41% | 1,578 | for lille mål efter gebyr |
 | 29/12 04:00 | BTC | 0.53% | 48,878 | for lille mål efter gebyr |
-| 29/12 03:15 | BTC | 0.69% | 48,707 | for lille mål efter gebyr |
-| 29/12 03:14 | ETH | 0.64% | 1,565 | for lille mål efter gebyr |
-| 29/12 03:11 | BTC | 0.71% | 48,711 | for lille mål efter gebyr |
-| 29/12 03:10 | ETH | 0.63% | 1,566 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 19521 |
-| Bybit | forbundet | 21391 |
-| Gate | forbundet | 24311 |
+| Binance | forbundet | 19546 |
+| Bybit | forbundet | 21466 |
+| Gate | forbundet | 24370 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 12531 |
+| OKX | forbundet | 12551 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 648 |
+| for lille mål efter gebyr | 652 |
