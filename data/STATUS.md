@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 29/12 03:00. Kører. Startet 20/12 13:22.
+Opdateret 29/12 03:05. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Opdateret 29/12 03:00. Kører. Startet 20/12 13:22.
 | Åbne handler | 0 |
 | Betalt i gebyr | $0.00 |
 | Kaskader set | 1810 |
-| Signaler | 631 |
+| Signaler | 633 |
 
 Under 100 handler: resultatet kan sagtens være held eller uheld.
 
@@ -21,7 +21,7 @@ Alle signaler tæller her, også dem botten lod være med at handle. Spørgsmål
 | Efter | Signaler | Gennemsnit | Steg |
 |---|---|---|---|
 | 15 min | 631 | -0.01% | 53% |
-| 1 time | 627 | -0.04% | 50% |
+| 1 time | 629 | -0.04% | 50% |
 | 4 timer | 621 | -0.01% | 51% |
 
 Ville have ramt: mål 332, stop 287, tid 10.
@@ -31,6 +31,8 @@ Ville have ramt: mål 332, stop 287, tid 10.
 
 | Tid | Mønt | Fald | Pris | Handlet |
 |---|---|---|---|---|
+| 29/12 03:03 | ETH | 0.50% | 1,570 | for lille mål efter gebyr |
+| 29/12 03:03 | BTC | 0.53% | 48,844 | for lille mål efter gebyr |
 | 29/12 02:27 | BTC | 0.61% | 48,980 | for lille mål efter gebyr |
 | 29/12 02:27 | ETH | 0.71% | 1,573 | for lille mål efter gebyr |
 | 29/12 02:04 | BTC | 0.46% | 48,838 | for lille mål efter gebyr |
@@ -44,21 +46,19 @@ Ville have ramt: mål 332, stop 287, tid 10.
 | 28/12 22:55 | ETH | 0.56% | 1,554 | for lille mål efter gebyr |
 | 28/12 17:30 | BTC | 0.59% | 48,258 | for lille mål efter gebyr |
 | 28/12 17:28 | ETH | 0.53% | 1,533 | for lille mål efter gebyr |
-| 28/12 17:27 | ETH | 0.52% | 1,533 | for lille mål efter gebyr |
-| 28/12 17:23 | BTC | 0.56% | 48,316 | for lille mål efter gebyr |
 
 ## Datakilder
 
 | Kilde | Status | Likvidationer |
 |---|---|---|
-| Binance | forbundet | 19064 |
-| Bybit | forbundet | 21134 |
-| Gate | forbundet | 23937 |
+| Binance | forbundet | 19081 |
+| Bybit | forbundet | 21143 |
+| Gate | forbundet | 23941 |
 | Kraken | forbundet |  |
-| OKX | forbundet | 12178 |
+| OKX | forbundet | 12193 |
 
 ## Hvorfor den lod være
 
 | Grund | Gange |
 |---|---|
-| for lille mål efter gebyr | 631 |
+| for lille mål efter gebyr | 633 |
