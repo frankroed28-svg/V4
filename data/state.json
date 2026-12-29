@@ -12092,11 +12092,11 @@
  "liqs": {
   "Gate": 25177,
   "Bybit": 22452,
-  "OKX": 13159,
+  "OKX": 13160,
   "Binance": 20892
  },
  "halted": null,
- "updated": 1798565006.1193376,
+ "updated": 1798565308.107446,
  "running": true,
  "feeds": {
   "Binance": "forbundet",
