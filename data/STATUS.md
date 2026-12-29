@@ -1,6 +1,6 @@
 # V4 Kaskade-rebound (papirpenge)
 
-Opdateret 29/12 06:59. Session slut. Startet 20/12 13:22.
+Opdateret 29/12 07:00. Kører. Startet 20/12 13:22.
 
 | | |
 |---|---|
