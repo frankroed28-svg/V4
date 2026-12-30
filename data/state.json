@@ -12845,7 +12845,8 @@
    "target": 49067.3,
    "cost_rt": 0.008002043391416854,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "stop"
   },
   {
    "t": 1798641018.0014677,
@@ -12859,7 +12860,8 @@
    "target": 1594.539,
    "cost_rt": 0.00829611055634135,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "stop"
   },
   {
    "t": 1798641246.001248,
@@ -12873,7 +12875,8 @@
    "target": 1591.734,
    "cost_rt": 0.008170527213301111,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "stop"
   },
   {
    "t": 1798641278.0004401,
@@ -12887,7 +12890,8 @@
    "target": 49030.06,
    "cost_rt": 0.008118684646708608,
    "traded": "for lille mål efter gebyr",
-   "done": false
+   "done": false,
+   "outcome": "stop"
   },
   {
    "t": 1798641422.0012841,
@@ -12916,21 +12920,50 @@
    "cost_rt": 0.00800204917402915,
    "traded": "for lille mål efter gebyr",
    "done": false
+  },
+  {
+   "t": 1798641620.0009289,
+   "coin": "BTC",
+   "price": 48618.350000000006,
+   "high": 49040.7,
+   "low": 48551.7,
+   "drop": 0.00997130954492901,
+   "ofi": 0.297,
+   "stop": 48326.6896,
+   "target": 48911.8,
+   "cost_rt": 0.008002056836564766,
+   "traded": "for lille mål efter gebyr",
+   "done": false,
+   "outcome": "mål"
+  },
+  {
+   "t": 1798641620.001038,
+   "coin": "ETH",
+   "price": 1576.9099999999999,
+   "high": 1591.525,
+   "low": 1573.565,
+   "drop": 0.011284774037479798,
+   "ofi": 0.338,
+   "stop": 1567.8461399999999,
+   "target": 1588.086,
+   "cost_rt": 0.008507321280225221,
+   "traded": "for lille mål efter gebyr",
+   "done": false
   }
  ],
  "since": 1797769377.234414,
- "cascades": 2255,
+ "cascades": 2256,
  "skips": {
-  "for lille mål efter gebyr": 719
+  "for lille mål efter gebyr": 721
  },
  "liqs": {
-  "Gate": 26755,
-  "Bybit": 23650,
-  "OKX": 14342,
-  "Binance": 22619
+  "Gate": 26787,
+  "Bybit": 23679,
+  "OKX": 14376,
+  "Binance": 22658
  },
  "halted": null,
- "updated": 1798641573.8579426,
+ "updated": 1798641875.6871417,
  "running": true,
  "feeds": {
   "Bybit": "forbundet",
