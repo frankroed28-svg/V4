@@ -13475,7 +13475,8 @@
    "cost_rt": 0.008198911122019252,
    "traded": "for lille mål efter gebyr",
    "done": false,
-   "r15m": 5.454014636008253e-05
+   "r15m": 5.454014636008253e-05,
+   "r1t": 0.00010908029272016506
   },
   {
    "t": 1798659234.0010548,
@@ -13506,7 +13507,7 @@
   "Binance": 23376
  },
  "halted": null,
- "updated": 1798660797.5594168,
+ "updated": 1798661099.0026312,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
