@@ -12526,10 +12526,10 @@
   "Gate": 25636,
   "Bybit": 22819,
   "OKX": 13621,
-  "Binance": 21568
+  "Binance": 21570
  },
  "halted": null,
- "updated": 1798599504.2173944,
+ "updated": 1798599805.512987,
  "running": true,
  "feeds": {
   "Kraken": "forbundet",
